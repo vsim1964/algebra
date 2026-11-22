@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#15244b" />
+    <meta
+      name="description"
+      content="Урок 2. Числовые выражения: порядок арифметических действий, скобки, степени, дробная черта, значение выражения и тренажёры с проверкой."
+    />
+    <title>Урок 2. Числовые выражения | Алгебра</title>
+    <link rel="stylesheet" href="../assets/css/algebra_02.css" />
+  </head>
+  <body>
+    <header class="topnav">
+      <div class="container navrow">
+        <a class="brand" href="#top"
+          ><span class="logo">∑</span>АЛГЕБРА
+          <span data-style="algebra_02-detail-1">/ УРОК 2</span></a
+        >
+        <nav class="navlinks" aria-label="Навигация">
+          <a href="#meaning">Понятие</a><a href="#order">Порядок действий</a
+          ><a href="#examples">Примеры</a><a href="#trainer">Тренажёр</a
+          ><a href="#practice">Практика</a>
+        </nav>
+      </div>
+    </header>
+    <div class="hero" id="top">
+      <div class="container">
+        <div>
+          <div class="eyebrow">
+            Глава I · Выражения, тождества, уравнения · § 1
+          </div>
+          <h1>Числовые<br />выражения</h1>
+          <p>
+            Как из чисел и знаков действий получить одно значение? Разберёмся с
+            порядком вычислений, скобками, степенями и дробной чертой.
+          </p>
+          <div class="tags">
+            <span>Теория</span><span>Наглядные схемы</span
+            ><span>Пошаговое вычисление</span><span>Самопроверка</span>
+          </div>
+        </div>
+        <div class="hero-scheme">
+          <div class="cap">Одни числа, разный результат</div>
+          <svg
+            viewBox="0 0 480 240"
+            role="img"
+            aria-label="7 + 2 умножить на 5 равно 17, а (7 + 2) умножить на 5 равно 45"
+          >
+            <rect
+              x="13"
+              y="22"
+              width="454"
+              height="88"
+              rx="16"
+              fill="#e9f3ff"
+            />
+            <rect
+              x="13"
+              y="127"
+              width="454"
+              height="88"
+              rx="16"
+              fill="#f2ebff"
+            />
+            <text x="36" y="77" fill="#2457ac" font-size="32" font-weight="800">
+              7 + 2 × 5
+            </text>
+            <text
+              x="425"
+              y="77"
+              text-anchor="end"
+              fill="#0e8878"
+              font-size="36"
+              font-weight="900"
+            >
+              17
+            </text>
+            <text
+              x="36"
+              y="182"
+              fill="#7244a7"
+              font-size="32"
+              font-weight="800"
+            >
+              (7 + 2) × 5
+            </text>
+            <text
+              x="425"
+              y="182"
+              text-anchor="end"
+              fill="#ce6d20"
+              font-size="36"
+              font-weight="900"
+            >
+              45
+            </text>
+            <text
+              x="240"
+              y="235"
+              text-anchor="middle"
+              font-size="13"
+              fill="#526783"
+            >
+              Скобки меняют последовательность действий.
+            </text>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <main class="container">
+      <div class="outcomes">
+        <div><b>01</b><span>Различать число и числовое выражение</span></div>
+        <div><b>02</b><span>Знать порядок арифметических действий</span></div>
+        <div>
+          <b>03</b><span>Вычислять выражения со скобками и степенями</span>
+        </div>
+        <div><b>04</b><span>Проверять ответы и находить ошибки</span></div>
+      </div>
+      <section class="section" id="meaning">
+        <div class="hline">
+          <span class="count">1</span>
+          <h2>Что такое числовое выражение?</h2>
+        </div>
+        <p class="lead">
+          Предположим, исследователь получил 3 коробки, в каждой по 12
+          документов, и ещё 7 документов отдельно. Сколько документов всего?
+        </p>
+        <div class="math">3 × 12 + 7</div>
+        <p>
+          Это запись, составленная из чисел и знаков арифметических действий.
+          Она называется <strong>числовым выражением</strong>. Вычислив её,
+          получим число 43.
+        </p>
+        <div class="note">
+          <strong>Определение.</strong> Числовое выражение представляет собой
+          математическую запись из чисел, знаков действий и при необходимости
+          скобок. <strong>Значение выражения</strong> представляет собой число,
+          полученное при правильном выполнении указанных действий.
+        </div>
+        <div class="grid3">
+          <div class="mini blue">
+            <div class="symbol">8 + 5</div>
+            <h3>Сложение</h3>
+            <p>Выражение. Значение равно 13.</p>
+          </div>
+          <div class="mini violet">
+            <div class="symbol">4 × (3 + 2)</div>
+            <h3>Со скобками</h3>
+            <p>Выражение. Значение равно 20.</p>
+          </div>
+          <div class="mini teal">
+            <div class="symbol">17</div>
+            <h3>Одно число</h3>
+            <p>Число также рассматривают как простейшее числовое выражение.</p>
+          </div>
+        </div>
+        <p>
+          Выражение и его значение не одно и то же. Например, записи
+          <strong>5 + 3</strong> и <strong>12 − 4</strong> различаются, но имеют
+          одинаковое значение: 8.
+        </p>
+        <div class="warning">
+          <strong>Не путайте.</strong> Запись «7 + 2 × 5» является выражением.
+          Запись «7 + 2 × 5 = 17» является числовым равенством: в ней
+          утверждается, чему равно значение выражения. Буквенные выражения мы
+          изучим на следующем уроке.
+        </div>
+      </section>
+      <section class="section" id="order">
+        <div class="hline">
+          <span class="count">2</span>
+          <h2>В каком порядке выполнять действия?</h2>
+        </div>
+        <p>
+          Для вычислений существуют общепринятые правила. Без них одна и та же
+          запись могла бы давать разные ответы.
+        </p>
+        <div class="hbox" aria-label="Порядок действий">
+          <div class="hlevel">
+            <b>① ( )</b><strong>Скобки</strong
+            ><small>Сначала действия внутри скобок</small>
+          </div>
+          <div class="hlevel">
+            <b>② x²</b><strong>Степени</strong
+            ><small>Затем возведение в степень</small>
+          </div>
+          <div class="hlevel">
+            <b>③ × ÷</b><strong>Умножение и деление</strong
+            ><small>Слева направо</small>
+          </div>
+          <div class="hlevel">
+            <b>④ + −</b><strong>Сложение и вычитание</strong
+            ><small>Слева направо</small>
+          </div>
+        </div>
+        <p>
+          Действия умножения и деления имеют
+          <strong>одинаковый приоритет</strong>. Это означает, что их выполняют
+          по порядку слева направо. То же справедливо для сложения и вычитания.
+        </p>
+        <div class="grid2">
+          <div class="mini">
+            <h3>Сначала умножение</h3>
+            <div class="math">7 + 2 × 5 = 17</div>
+            <p>Сначала 2 × 5 = 10. Затем 7 + 10 = 17.</p>
+          </div>
+          <div class="mini">
+            <h3>Сначала скобки</h3>
+            <div class="math">(7 + 2) × 5 = 45</div>
+            <p>Сначала 7 + 2 = 9. Затем 9 × 5 = 45.</p>
+          </div>
+        </div>
+        <div class="note purple">
+          <strong>Важный принцип.</strong> Правила задают порядок действий, а не
+          требуют «сделать все умножения во всём выражении раньше всех делений».
+          Если операции одного уровня идут подряд, двигаемся слева направо.
+        </div>
+        <div class="math">24 ÷ 3 × 2 = 8 × 2 = 16</div>
+        <p>
+          Если ошибочно начать с 3 × 2, получим 4. Но такое изменение порядка не
+          соответствует данной записи. Если нужен именно этот результат,
+          требуется поставить скобки: 24 ÷ (3 × 2) = 4.
+        </p>
+      </section>
+      <section class="section" id="examples">
+        <div class="hline">
+          <span class="count">3</span>
+          <h2>Разбираем вычисления шаг за шагом</h2>
+        </div>
+        <p>
+          Для выражения <strong>20 − 3 × (4 + 2)</strong> сначала вычисляем
+          сумму в скобках, затем выполняем умножение и только после этого
+          вычитание.
+        </p>
+        <div class="diagram">
+          <svg
+            viewBox="0 0 730 265"
+            role="img"
+            aria-label="Схема вычисления: 4+2 равно 6, 3 умножить на 6 равно 18, 20-18 равно 2"
+          >
+            <defs>
+              <marker
+                id="arr"
+                markerWidth="8"
+                markerHeight="8"
+                refX="7"
+                refY="3.5"
+                orient="auto"
+              >
+                <path d="M0 0 L7 3.5 L0 7Z" fill="#7185ad" />
+              </marker>
+            </defs>
+            <g font-family="system-ui,Arial" text-anchor="middle">
+              <rect
+                x="14"
+                y="72"
+                width="180"
+                height="118"
+                rx="15"
+                fill="#efeaff"
+              />
+              <text x="104" y="101" font-size="15" fill="#7348ad">
+                Сначала скобки
+              </text>
+              <text
+                x="104"
+                y="143"
+                font-size="27"
+                font-weight="800"
+                fill="#5934a0"
+              >
+                4 + 2 = 6
+              </text>
+              <rect
+                x="275"
+                y="72"
+                width="180"
+                height="118"
+                rx="15"
+                fill="#e6f4ff"
+              />
+              <text x="365" y="101" font-size="15" fill="#2960a6">
+                Затем умножение
+              </text>
+              <text
+                x="365"
+                y="143"
+                font-size="27"
+                font-weight="800"
+                fill="#2455a2"
+              >
+                3 × 6 = 18
+              </text>
+              <rect
+                x="536"
+                y="72"
+                width="180"
+                height="118"
+                rx="15"
+                fill="#e4f8ed"
+              />
+              <text x="626" y="101" font-size="15" fill="#087f61">
+                Наконец вычитание
+              </text>
+              <text
+                x="626"
+                y="143"
+                font-size="27"
+                font-weight="800"
+                fill="#087f61"
+              >
+                20 − 18 = 2
+              </text>
+              <path
+                d="M200 130H265 M461 130H526"
+                stroke="#7185ad"
+                stroke-width="3"
+                marker-end="url(#arr)"
+                fill="none"
+              />
+              <text
+                x="365"
+                y="28"
+                font-size="25"
+                font-weight="800"
+                fill="#273d6d"
+              >
+                20 − 3 × (4 + 2)
+              </text>
+              <text x="365" y="238" font-size="16" fill="#60708c">
+                Одно выражение, три последовательных вычисления
+              </text>
+            </g>
+          </svg>
+          <figcaption>
+            Схема показывает порядок арифметических действий, а не замену
+            равенства произвольными операциями.
+          </figcaption>
+        </div>
+        <p>
+          Посмотрите также на пример со степенью.
+          <strong>Степень</strong> обозначает повторное умножение числа на само
+          себя. Например, 3² = 3 × 3 = 9.
+        </p>
+        <div class="math">(12 − 4) ÷ 2 + 3² = 8 ÷ 2 + 9 = 13</div>
+        <div class="warning">
+          <strong>Отрицательные числа и степень.</strong> Скобки могут
+          существенно менять смысл: (−3)² = 9, но −3² = −9. Во втором случае
+          минус стоит перед квадратом числа 3.
+        </div>
+      </section>
+      <section class="section">
+        <div class="hline">
+          <span class="count">4</span>
+          <h2>Дробная черта и деление на ноль</h2>
+        </div>
+        <p>
+          В обыкновенной дроби горизонтальная черта означает деление, причём
+          выражение <strong>над чертой</strong> называется
+          <strong>числителем</strong>, а выражение
+          <strong>под чертой</strong> называется <strong>знаменателем</strong>.
+          Каждое из них вычисляют как единое целое.
+        </p>
+        <div class="diagram">
+          <div data-style="algebra_02-detail-2">
+            <div class="fraction">
+              <span class="top">8 + 4</span><span class="bottom">2 + 1</span>
+            </div>
+            <span>=</span>
+            <div class="fraction">
+              <span class="top">12</span><span class="bottom">3</span>
+            </div>
+            <span>= 4</span>
+          </div>
+          <figcaption>
+            Горизонтальная дробная черта объединяет действия в числителе и
+            знаменателе.
+          </figcaption>
+        </div>
+        <p>
+          Такое выражение можно записать в одну строку, явно указав границы
+          скобками: <strong>(8 + 4) ÷ (2 + 1) = 4</strong>.
+        </p>
+        <div class="warning">
+          <strong>Ограничение.</strong> Делить на ноль нельзя. Поэтому выражение
+          12 ÷ (5 − 5) не имеет числового значения в обычной арифметике. Не
+          путайте его с выражением, значение которого равно нулю, например 5 − 5
+          = 0.
+        </div>
+      </section>
+      <section class="section" id="trainer">
+        <div class="hline">
+          <span class="count">5</span>
+          <h2>Интерактивный тренажёр вычислений</h2>
+        </div>
+        <p>
+          Выберите пример и последовательно выполняйте действия. На каждом шаге
+          будет показано, какая часть выражения вычисляется и почему.
+        </p>
+        <div class="lab">
+          <h3>Математический маршрут</h3>
+          <div
+            class="buttonrow"
+            id="exampleButtons"
+            aria-label="Выбор выражения"
+          ></div>
+          <div class="output">
+            <div class="step-counter" id="stepCounter">Шаг 1</div>
+            <div class="step-display" id="stepDisplay" aria-live="polite">
+              7 + 2 × 5
+            </div>
+            <div class="step-explain" id="stepExplain">Сначала умножение.</div>
+            <div class="progress" aria-label="Прогресс вычисления">
+              <div id="stepProgress"></div>
+            </div>
+            <div class="buttonrow">
+              <button class="btn" type="button" id="stepNext">
+                Следующий шаг</button
+              ><button class="btn secondary" type="button" id="stepReset">
+                С начала
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="note">
+          Попробуйте предсказать результат до нажатия на кнопку. Затем сравните
+          своё предположение с очередным шагом.
+        </p>
+      </section>
+      <section class="section">
+        <div class="hline">
+          <span class="count">6</span>
+          <h2>Как числовые выражения описывают реальные задачи</h2>
+        </div>
+        <p>
+          Допустим, историк разбирает документы. В три коробки поместили по 12
+          дел, ещё 7 дел остались отдельно. Вся информация представляется одним
+          выражением:
+        </p>
+        <div class="math">3 × 12 + 7 = 43</div>
+        <p>
+          Порядок действий отражает сам смысл задачи: сначала определяем
+          количество дел в коробках (3 × 12), затем прибавляем оставшиеся 7.
+        </p>
+        <div class="grid2">
+          <div class="mini">
+            <h3>Без скобок</h3>
+            <div class="math">12 + 4 × 6 = 36</div>
+            <p>12 отдельных предметов и четыре пачки по шесть.</p>
+          </div>
+          <div class="mini">
+            <h3>Со скобками</h3>
+            <div class="math">(12 + 4) × 6 = 96</div>
+            <p>
+              Шесть одинаковых наборов, каждый из которых содержит 12 + 4
+              предмета.
+            </p>
+          </div>
+        </div>
+        <p>
+          Две похожие записи описывают разные ситуации. Правильное решение
+          начинается с перевода смысла задачи на язык арифметики.
+        </p>
+      </section>
+      <section class="section" id="practice">
+        <div class="hline">
+          <span class="count">7</span>
+          <h2>Практическая проверка</h2>
+        </div>
+        <p>
+          Шесть заданий с автоматической проверкой. Выберите один вариант, после
+          чего нажмите «Проверить ответы». Каждый результат сопровождается
+          пояснением. Для повторной попытки можно изменить ответы и проверить их
+          снова.
+        </p>
+        <div id="quizHost"></div>
+        <div class="buttonrow">
+          <button id="quizCheck" class="btn" type="button">
+            Проверить ответы</button
+          ><button id="quizReset" class="btn secondary" type="button">
+            Начать заново
+          </button>
+        </div>
+        <div id="quizScore" class="score" role="status" aria-live="polite">
+          Пока нет проверенных ответов.
+        </div>
+      </section>
+      <section class="section">
+        <div class="hline">
+          <span class="count">8</span>
+          <h2>Что необходимо запомнить</h2>
+        </div>
+        <div class="grid3">
+          <div class="mini blue">
+            <h3>Выражение</h3>
+            <p>Математическая запись из чисел и знаков действий.</p>
+          </div>
+          <div class="mini violet">
+            <h3>Порядок действий</h3>
+            <p>Скобки, степени, умножение и деление, сложение и вычитание.</p>
+          </div>
+          <div class="mini teal">
+            <h3>Значение</h3>
+            <p>
+              Результат правильного вычисления, если все операции допустимы.
+            </p>
+          </div>
+        </div>
+        <div class="lesson-end">
+          <strong>Следующий урок 3: «Выражения с переменными».</strong>
+          <p>
+            Мы научимся заменять конкретные числа буквами и описывать общие
+            математические закономерности. Это один из ключевых шагов от
+            арифметики к алгебре.
+          </p>
+        </div>
+        <div class="section-nav">
+          <a href="#meaning">Вернуться к началу</a
+          ><a href="#trainer">Ещё раз пройти тренажёр</a
+          ><a href="#practice">Повторить задания</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        АЛГЕБРА · Глава I · § 1 · Урок 2 «Числовые выражения». Интерактивное
+        учебное пособие. Работает без интернета.
+      </div>
+    </footer>
+    <script src="../assets/js/algebra_02.js"></script>
+  </body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172557">
+  <meta name="description" content="Красочный интерактивный урок алгебры: числовые промежутки, интервалы, отрезки, полуинтервалы, бесконечность и самостоятельная проверка знаний.">
+  <title>Урок 11. Числовые промежутки | Алгебра</title>
+  <link rel="stylesheet" href="../assets/css/algebra_11.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a href="#top" class="brand" aria-label="В начало урока"><span class="brand-icon">∑</span> АЛГЕБРА <span data-style="algebra_11-detail-1">/ Урок 11</span></a>
+      <nav class="topnav" aria-label="Разделы урока">
+        <a href="#idea">Понятие</a><a href="#types">Виды</a><a href="#scheme">Схема</a><a href="#practice">Тренажёр</a><a href="#quiz">Проверка</a>
+      </nav>
+      <button type="button" class="print-btn" data-action="print">Печать ↗</button>
+    </div>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Глава II. Функции · § 4</div>
+        <h1>Числовые<br>промежутки<span data-style="algebra_11-detail-2">.</span></h1>
+        <p>Как записать сразу бесконечно много чисел? Научимся понимать интервалы, отрезки и полуинтервалы, читать скобки и изображать множества чисел на прямой.</p>
+        <div class="hero-tags"><span>Теория</span><span>Цветные схемы</span><span>Интерактив</span><span>Самопроверка</span></div>
+        <a href="#idea" class="cta">Начать урок <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-chart" aria-label="Изображение промежутка от 2 включительно до 5 не включительно">
+        <div class="chart-overline">Одна запись, бесконечно много чисел</div>
+        <div class="hero-formula">2 ≤ x &lt; 5 <span data-style="algebra_11-detail-3">⇔</span> [2; 5)</div>
+        <svg viewBox="0 0 480 192" role="img" aria-label="Числовая прямая: от 2 до 5, точка 2 закрашена, точка 5 пустая">
+          <rect x="18" y="49" width="444" height="91" rx="20" fill="#f2f6ff"/>
+          <line x1="45" x2="434" y1="96" y2="96" stroke="#9eacc7" stroke-width="3"/>
+          <path d="M434 96 l-10 -6 v12 z" fill="#9eacc7"/>
+          <line x1="180" y1="96" x2="315" y2="96" stroke="#356af7" stroke-width="12" stroke-linecap="round"/>
+          <g fill="#6b7896" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="90" y="130">0</text><text x="135" y="130">1</text><text x="180" y="130">2</text><text x="225" y="130">3</text><text x="270" y="130">4</text><text x="315" y="130">5</text><text x="360" y="130">6</text>
+          </g>
+          <g stroke="#97a9ca" stroke-width="2"><path d="M90 89v14 M135 89v14 M180 89v14 M225 89v14 M270 89v14 M315 89v14 M360 89v14"/></g>
+          <circle cx="180" cy="96" r="10" fill="#356af7" stroke="white" stroke-width="3"/>
+          <circle cx="315" cy="96" r="10" fill="white" stroke="#356af7" stroke-width="4"/>
+          <text x="180" y="70" font-size="14" font-weight="850" text-anchor="middle" fill="#356af7">включено</text>
+          <text x="315" y="70" font-size="14" font-weight="850" text-anchor="middle" fill="#d3526b">исключено</text>
+        </svg>
+        <div class="hero-foot"><span>● Закрашенная граница</span><span>○ Незакрашенная граница</span></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="learning-goals" aria-label="Цели урока">
+      <div class="goals-title"><strong>После урока вы сможете</strong><span>Читать, записывать и изображать числовые промежутки.</span></div>
+      <div><strong>01. Понимать</strong><span>Какие числа удовлетворяют неравенству.</span></div>
+      <div><strong>02. Изображать</strong><span>Промежутки на числовой прямой.</span></div>
+      <div><strong>03. Записывать</strong><span>Интервалы с помощью скобок.</span></div>
+    </div>
+
+    <section class="lesson-section" id="idea">
+      <span class="section-index">01 / Основное понятие</span>
+      <h2 class="section-heading">Как описать бесконечно много чисел?</h2>
+      <p class="lead">Возьмём неравенство <strong>2 &lt; x &lt; 5</strong>. Оно означает, что число <i>x</i> больше двух, но меньше пяти. Значениями <i>x</i> могут быть 3, 4, 2,5, 4,99 и бесконечно много других чисел.</p>
+      <div class="example-grid">
+        <article class="panel">
+          <h3>Подходят</h3>
+          <div class="formula">2 &lt; x &lt; 5</div>
+          <p><strong>2,1; 3; 3,75; 4,999</strong>. Все они находятся строго между 2 и 5.</p>
+          <p class="small">Между любыми двумя разными числами можно найти ещё одно число, поэтому перечислить все значения невозможно.</p>
+        </article>
+        <article class="panel">
+          <h3>Не подходят</h3>
+          <div class="formula pink">x = 2 или x = 5</div>
+          <p>Оба крайних числа <strong>исключены</strong>, потому что используются строгие знаки <b>&lt;</b>.</p>
+          <p class="small">Не подходят также 1, 6 и любые другие значения за пределами промежутка.</p>
+        </article>
+      </div>
+      <div class="concept"><b>Определение.</b> Числовой промежуток представляет собой множество всех действительных чисел между заданными границами. Сами границы могут входить в промежуток или не входить. Здесь «действительные числа» означают все числа, которые можно расположить на обычной числовой прямой.</div>
+    </section>
+
+    <section class="lesson-section" id="drawing">
+      <span class="section-index">02 / Изображение</span>
+      <h2 class="section-heading">Числовая прямая и границы</h2>
+      <p class="lead">Числовая прямая устроена просто: справа числа больше, слева меньше. Закрашенный кружок означает, что граничное число разрешено. Пустой кружок означает, что оно исключено.</p>
+      <div class="diagram-panel">
+        <div class="row-top"><h3>Пример: 2 ≤ x &lt; 5</h3><span class="chip">от 2 включительно до 5 не включительно</span></div>
+        <svg viewBox="0 0 950 200" class="numberline" role="img" aria-label="Промежуток от 2 включительно до 5 не включительно">
+          <rect x="30" y="32" width="890" height="120" rx="16" fill="#f6f9ff"/>
+          <line x1="72" y1="95" x2="891" y2="95" stroke="#97a7c4" stroke-width="3"/>
+          <path d="M891 95 l-12 -7 v14 z" fill="#97a7c4"/>
+          <line x1="344" y1="95" x2="617" y2="95" stroke="#356af7" stroke-width="13" stroke-linecap="round"/>
+          <g stroke="#91a5c8" stroke-width="2"><path d="M162 87v16 M253 87v16 M344 87v16 M435 87v16 M526 87v16 M617 87v16 M708 87v16 M799 87v16"/></g>
+          <g font-size="22" fill="#586985" text-anchor="middle" font-weight="650"><text x="162" y="131">0</text><text x="253" y="131">1</text><text x="344" y="131">2</text><text x="435" y="131">3</text><text x="526" y="131">4</text><text x="617" y="131">5</text><text x="708" y="131">6</text><text x="799" y="131">7</text></g>
+          <circle cx="344" cy="95" r="11" fill="#356af7" stroke="white" stroke-width="3"/>
+          <circle cx="617" cy="95" r="11" fill="#fff" stroke="#356af7" stroke-width="4"/>
+          <text x="344" y="58" font-size="17" font-weight="850" fill="#315fcf" text-anchor="middle">включено</text>
+          <text x="617" y="58" font-size="17" font-weight="850" fill="#d4556b" text-anchor="middle">не включено</text>
+          <text x="480" y="177" text-anchor="middle" font-size="15" fill="#50617e">Каждая точка синего участка обозначает подходящее число.</text>
+        </svg>
+        <div class="legend"><span><i class="filled-dot" aria-hidden="true"></i> ● граница включена, знак ≤ или ≥</span><span><i class="empty-dot" aria-hidden="true"></i> ○ граница исключена, знак &lt; или &gt;</span></div>
+      </div>
+    </section>
+
+    <section class="lesson-section" id="types">
+      <span class="section-index">03 / Классификация</span>
+      <h2 class="section-heading">Четыре вида промежутков</h2>
+      <p class="lead">Вся система основана на двух решениях: включать ли левую границу и включать ли правую. Квадратная скобка <b>[ ]</b> включает число, круглая <b>( )</b> исключает.</p>
+      <div class="type-grid">
+        <article class="type-card blue">
+          <div class="type-top"><h3>Интервал</h3><span class="type-number">01 / ОТКРЫТЫЙ</span></div>
+          <div class="interval-notation">(2; 5)</div>
+          <p><b>2 &lt; x &lt; 5</b></p>
+          <svg viewBox="0 0 420 112" role="img" aria-label="Обе границы исключены">
+            <line x1="25" y1="48" x2="398" y2="48" stroke="#b7c5dd" stroke-width="3"/><path d="M398 48l-10 -7v14z" fill="#b7c5dd"/>
+            <line x1="118" y1="48" x2="302" y2="48" stroke="#356af7" stroke-width="10"/><circle cx="118" cy="48" r="10" fill="white" stroke="#356af7" stroke-width="4"/><circle cx="302" cy="48" r="10" fill="white" stroke="#356af7" stroke-width="4"/>
+            <g font-size="18" font-weight="750" text-anchor="middle" fill="#51627f"><text x="118" y="85">2</text><text x="302" y="85">5</text></g>
+          </svg>
+          <p class="explain">Ни одна из границ не входит.</p>
+        </article>
+        <article class="type-card teal">
+          <div class="type-top"><h3>Отрезок</h3><span class="type-number">02 / ЗАКРЫТЫЙ</span></div>
+          <div class="interval-notation">[2; 5]</div>
+          <p><b>2 ≤ x ≤ 5</b></p>
+          <svg viewBox="0 0 420 112" role="img" aria-label="Обе границы включены">
+            <line x1="25" y1="48" x2="398" y2="48" stroke="#b7c5dd" stroke-width="3"/><path d="M398 48l-10 -7v14z" fill="#b7c5dd"/>
+            <line x1="118" y1="48" x2="302" y2="48" stroke="#04a7a4" stroke-width="10"/><circle cx="118" cy="48" r="10" fill="#04a7a4" stroke="white" stroke-width="3"/><circle cx="302" cy="48" r="10" fill="#04a7a4" stroke="white" stroke-width="3"/>
+            <g font-size="18" font-weight="750" text-anchor="middle" fill="#51627f"><text x="118" y="85">2</text><text x="302" y="85">5</text></g>
+          </svg>
+          <p class="explain">Обе границы входят.</p>
+        </article>
+        <article class="type-card orange">
+          <div class="type-top"><h3>Полуинтервал</h3><span class="type-number">03 / СЛЕВА ВКЛЮЧЕНО</span></div>
+          <div class="interval-notation">[2; 5)</div>
+          <p><b>2 ≤ x &lt; 5</b></p>
+          <svg viewBox="0 0 420 112" role="img" aria-label="Левая граница включена, правая исключена">
+            <line x1="25" y1="48" x2="398" y2="48" stroke="#b7c5dd" stroke-width="3"/><path d="M398 48l-10 -7v14z" fill="#b7c5dd"/>
+            <line x1="118" y1="48" x2="302" y2="48" stroke="#efaa39" stroke-width="10"/><circle cx="118" cy="48" r="10" fill="#efaa39" stroke="white" stroke-width="3"/><circle cx="302" cy="48" r="10" fill="white" stroke="#efaa39" stroke-width="4"/>
+            <g font-size="18" font-weight="750" text-anchor="middle" fill="#51627f"><text x="118" y="85">2</text><text x="302" y="85">5</text></g>
+          </svg>
+          <p class="explain">Левая граница входит, правая нет.</p>
+        </article>
+        <article class="type-card pink">
+          <div class="type-top"><h3>Полуинтервал</h3><span class="type-number">04 / СПРАВА ВКЛЮЧЕНО</span></div>
+          <div class="interval-notation">(2; 5]</div>
+          <p><b>2 &lt; x ≤ 5</b></p>
+          <svg viewBox="0 0 420 112" role="img" aria-label="Левая граница исключена, правая включена">
+            <line x1="25" y1="48" x2="398" y2="48" stroke="#b7c5dd" stroke-width="3"/><path d="M398 48l-10 -7v14z" fill="#b7c5dd"/>
+            <line x1="118" y1="48" x2="302" y2="48" stroke="#ed6477" stroke-width="10"/><circle cx="118" cy="48" r="10" fill="white" stroke="#ed6477" stroke-width="4"/><circle cx="302" cy="48" r="10" fill="#ed6477" stroke="white" stroke-width="3"/>
+            <g font-size="18" font-weight="750" text-anchor="middle" fill="#51627f"><text x="118" y="85">2</text><text x="302" y="85">5</text></g>
+          </svg>
+          <p class="explain">Левая граница не входит, правая входит.</p>
+        </article>
+      </div>
+      <div class="scheme" id="scheme">
+        <h3>Схема: как выбрать правильные скобки?</h3>
+        <div class="scheme-top"><div class="scheme-root">Посмотрите на знаки неравенства</div><div class="scheme-stem" aria-hidden="true"></div></div>
+        <div class="scheme-branches">
+          <div class="scheme-branch"><h4>Что стоит у левой границы?</h4><div class="scheme-choices"><div data-style="algebra_11-detail-4" class="scheme-choice">≤ → [</div><div data-style="algebra_11-detail-5" class="scheme-choice">&lt; → (</div></div></div>
+          <div class="scheme-branch"><h4>Что стоит у правой границы?</h4><div class="scheme-choices"><div data-style="algebra_11-detail-4" class="scheme-choice">≤ → ]</div><div data-style="algebra_11-detail-5" class="scheme-choice">&lt; → )</div></div></div>
+        </div>
+        <p class="scheme-note"><b>Правило:</b> квадратная скобка означает «включено», круглая означает «исключено».</p>
+      </div>
+    </section>
+
+    <section class="lesson-section" id="practice">
+      <span class="section-index">04 / Интерактивный тренажёр</span>
+      <h2 class="section-heading">Постройте собственный промежуток</h2>
+      <p class="lead">Поменяйте числа и включение границ. Диаграмма, неравенство и запись со скобками изменятся одновременно. Так можно самостоятельно проверить любой из четырёх видов промежутков.</p>
+      <div class="interactive">
+        <h3>Конструктор числовой прямой</h3>
+        <p class="interactive-lead">Выберите две границы и отметьте, входят ли они в промежуток.</p>
+        <div class="controls">
+          <div class="control-card">
+            <label class="text-label" for="leftInput">ЛЕВАЯ ГРАНИЦА</label>
+            <div class="control-row"><input id="leftInput" type="number" min="-9" max="9" step="1" value="2"><label class="switch-label"><input id="leftClosed" type="checkbox" checked> Число включено</label></div>
+          </div>
+          <div class="control-card">
+            <label class="text-label" for="rightInput">ПРАВАЯ ГРАНИЦА</label>
+            <div class="control-row"><input id="rightInput" type="number" min="-9" max="9" step="1" value="5"><label class="switch-label"><input id="rightClosed" type="checkbox"> Число включено</label></div>
+          </div>
+        </div>
+        <div class="interactive-plot">
+          <svg id="liveLine" viewBox="0 0 920 190" role="img" aria-label="Интерактивная числовая прямая"></svg>
+        </div>
+        <div class="live-output" aria-live="polite"><span class="result-word" id="liveInequality">2 ≤ x &lt; 5</span><span data-style="algebra_11-detail-6">⇔</span><span class="result" id="liveInterval">[2; 5)</span></div>
+        <div class="error-text" id="liveError" role="status"></div>
+      </div>
+    </section>
+
+    <section class="lesson-section" id="infinity">
+      <span class="section-index">05 / Промежутки без конечной границы</span>
+      <h2 class="section-heading">Что делать, если числа продолжаются бесконечно?</h2>
+      <p class="lead">Условие <b>x &gt; 3</b> допускает любые числа больше трёх. У такого промежутка нет правой конечной границы. Для записи используются символы <b>+∞</b> и <b>−∞</b>.</p>
+      <div class="rays">
+        <article class="ray-card">
+          <h3>Все числа больше 3</h3><div class="notation">(3; +∞)</div>
+          <svg viewBox="0 0 450 116" role="img" aria-label="Луч вправо от точки 3, сама точка исключена">
+            <line x1="28" y1="52" x2="420" y2="52" stroke="#c0cde3" stroke-width="3"/><line x1="182" y1="52" x2="411" y2="52" stroke="#356af7" stroke-width="9"/><path d="M423 52 l-18 -12 v24 z" fill="#356af7"/><circle cx="182" cy="52" r="10" fill="white" stroke="#356af7" stroke-width="4"/>
+            <text x="182" y="92" text-anchor="middle" fill="#516481" font-size="20" font-weight="800">3</text><text x="402" y="26" fill="#356af7" font-size="19" font-weight="850">+∞</text>
+          </svg>
+          <p class="small">При <b>x ≥ 3</b> запись меняется на <b>[3; +∞)</b>.</p>
+        </article>
+        <article class="ray-card">
+          <h3>Все числа не больше 3</h3><div class="notation">(−∞; 3]</div>
+          <svg viewBox="0 0 450 116" role="img" aria-label="Луч влево до точки 3 включительно">
+            <line x1="28" y1="52" x2="420" y2="52" stroke="#c0cde3" stroke-width="3"/><line x1="41" y1="52" x2="277" y2="52" stroke="#04a7a4" stroke-width="9"/><path d="M27 52 l18 -12 v24 z" fill="#04a7a4"/><circle cx="277" cy="52" r="10" fill="#04a7a4" stroke="white" stroke-width="3"/>
+            <text x="277" y="92" text-anchor="middle" fill="#516481" font-size="20" font-weight="800">3</text><text x="27" y="26" fill="#04a7a4" font-size="19" font-weight="850">−∞</text>
+          </svg>
+          <p class="small">Промежуток содержит и все меньшие числа, и само число 3.</p>
+        </article>
+      </div>
+      <div class="alert"><b>Важная тонкость.</b> Бесконечность не является обычным числом, поэтому рядом с символами <b>+∞</b> и <b>−∞</b> всегда ставится круглая скобка. Например, запись <b>[3; +∞]</b> неверна.</div>
+    </section>
+
+    <section class="lesson-section" id="application">
+      <span class="section-index">06 / Зачем это нужно?</span>
+      <h2 class="section-heading">От чисел к описанию изменений</h2>
+      <div class="applied">
+        <div><h3>Автомобиль ехал с 10:00 до 12:00</h3><p>Обозначим время буквой <b>t</b>. Если рассматривать всю поездку, включая начало и конец, то время может принимать значения от 10 до 12 включительно.</p><div class="formula">t ∈ [10; 12]</div><p class="small">Символ <b>∈</b> читается «принадлежит». Он сообщает, что значение t находится в данном промежутке.</p></div>
+        <div class="timeline">
+          <svg viewBox="0 0 450 176" role="img" aria-label="Шкала времени поездки, от 10 до 12 часов включительно">
+            <text x="225" y="29" text-anchor="middle" font-size="19" font-weight="850" fill="#193568">Время поездки</text>
+            <line x1="48" y1="90" x2="399" y2="90" stroke="#adbfda" stroke-width="3"/>
+            <line x1="88" y1="90" x2="365" y2="90" stroke="#04a7a4" stroke-width="13" stroke-linecap="round"/>
+            <circle cx="88" cy="90" r="11" fill="#04a7a4" stroke="white" stroke-width="3"/><circle cx="365" cy="90" r="11" fill="#04a7a4" stroke="white" stroke-width="3"/>
+            <g fill="#344c76" font-weight="850" font-size="19" text-anchor="middle"><text x="88" y="135">10:00</text><text x="226" y="135">11:00</text><text x="365" y="135">12:00</text></g>
+            <text x="225" y="162" text-anchor="middle" fill="#54718b" font-size="14">Все моменты между 10:00 и 12:00</text>
+          </svg>
+        </div>
+      </div>
+      <p data-style="algebra_11-detail-7" class="lead">На следующем уроке мы сможем каждому моменту времени поставить в соответствие скорость автомобиля. Так возникнет понятие <b>функции</b>, то есть правила, по которому каждому допустимому входному значению соответствует ровно одно выходное значение.</p>
+    </section>
+
+    <section class="lesson-section" id="quiz">
+      <span class="section-index">07 / Проверьте себя</span>
+      <h2 class="section-heading">Небольшой экзамен</h2>
+      <p class="lead">Ответьте на три вопроса. После проверки вы получите оценку и объяснение каждого ответа.</p>
+      <div class="quiz">
+        <div class="quiz-head"><strong data-style="algebra_11-detail-8">Самостоятельная работа</strong><span class="progress" id="quizProgress">0 из 3 выбрано</span></div>
+        <div id="questions"></div>
+        <div class="quiz-actions"><button type="button" class="primary-btn" id="checkQuiz">Проверить ответы</button><button type="button" class="secondary-btn" id="resetQuiz">Начать заново</button></div>
+        <div class="quiz-result" id="quizResult" role="status" aria-live="polite"></div>
+      </div>
+      <div class="next"><h3>Главное, что нужно запомнить</h3><p>Числовой промежуток описывает множество допустимых чисел. Квадратные скобки включают границы, круглые исключают. На прямой этому соответствуют закрашенные и пустые кружки. Следующая тема: <b>что такое функция</b> и как одна величина зависит от другой.</p></div>
+    </section>
+  </main>
+  <footer><div class="container"><span>АЛГЕБРА · Глава II · § 4 · Урок 11. Числовые промежутки</span><span>Интерактивное учебное пособие · Работает без подключения к интернету</span></div></footer>
+
+  <script src="../assets/js/algebra_11.js"></script>
+<script src="../assets/js/common.js"></script>
+</body>
+</html>

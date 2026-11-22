@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11234b"><meta name="description" content="Урок 10 курса алгебры: что такое формула, как составлять буквенные равенства, подставлять значения, выражать неизвестную величину. Схемы, три интерактивные лаборатории, двенадцать заданий с самопроверкой.">
+<title>Урок 10. Формулы | Алгебра</title><style>
+:root{color-scheme:light;--bg:#f3f6fc;--ink:#22314d;--muted:#5c6b83;--navy:#101e3f;--blue:#2a61cf;--violet:#7452cc;--teal:#087f75;--orange:#ce7b2c;--line:#dbe5f2;--white:#fff;--shadow:0 12px 38px #1b356610}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:83px}body{margin:0;font:17px/1.72 system-ui,-apple-system,'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink)}a{color:var(--blue)}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #f4b44f;outline-offset:3px}.container{width:min(1150px,calc(100% - 34px));margin:0 auto}.topbar{background:#fff;border-bottom:1px solid #e4ebf4;position:sticky;top:0;z-index:10}.navline{min-height:61px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:13px;font-weight:850;letter-spacing:.02em;text-decoration:none;color:#284071;white-space:nowrap}.brand-icon{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#2b61d5,#7552d4);color:white;font-size:21px;margin-right:7px}.topbar nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end}.topbar nav a{font-size:13px;font-weight:750;text-decoration:none;color:#546785}.topbar nav a:hover{color:#2456be}.hero{background:radial-gradient(circle at 84% 9%,#4c61b9 0,transparent 39%),linear-gradient(115deg,#101d3f,#243c78 63%,#177d88);color:white}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:45px;align-items:center;padding-block:65px 75px}.eyebrow{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:850;color:#bad3ff}.hero h1{font-size:clamp(48px,7.4vw,84px);line-height:1.04;letter-spacing:-.065em;margin:13px 0 20px}.hero-lead{font-size:clamp(17px,1.85vw,21px);color:#e2ecff;max-width:630px;line-height:1.56}.hero-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.hero-pills span{border:1px solid #ffffff42;background:#ffffff16;color:#edf4ff;padding:6px 10px;border-radius:22px;font-size:12px;font-weight:700}.hero-visual{border:1px solid #ffffff40;background:#ffffff12;border-radius:26px;padding:27px;box-shadow:0 20px 55px #07102f55}.hero-visual>small{font-size:11px;color:#c5d8fb;font-weight:800;letter-spacing:.13em}.hero-formula{font:800 clamp(38px,5vw,65px)/1.4 Georgia,'Times New Roman',serif;text-align:center;background:#f0f4ff;color:#2a509c;border-radius:18px;margin:16px 0;padding:15px}.hero-examples{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-examples>div{background:#ffffff14;border:1px solid #ffffff30;border-radius:14px;padding:11px}.hero-examples span{display:block;font-size:13px;color:#e1ebff}.hero-examples b{font-size:19px;color:#a9f3df}.hero-caption{font-size:13px;color:#d3e2fb;margin-top:14px}.page{padding:32px 0 65px}.intro{background:#e5f5f3;border-left:5px solid #0fa68e;color:#28575a;border-radius:0 14px 14px 0;padding:20px 23px;margin-bottom:22px}.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 23px}.toc a{font-size:12px;font-weight:800;text-decoration:none;border:1px solid #d9e5f4;background:white;color:#4d6181;padding:8px 11px;border-radius:9px}.toc a:hover{background:#eef3ff;color:var(--blue)}.section{background:#fff;border:1px solid var(--line);border-radius:24px;margin-bottom:23px;padding:clamp(21px,3.8vw,40px);box-shadow:var(--shadow);scroll-margin-top:85px}.section-kicker{font-size:12px;color:#7551c2;font-weight:900;letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px}h2{font-size:clamp(24px,3.1vw,36px);line-height:1.25;letter-spacing:-.035em;margin:0 0 18px}h3{font-size:21px;line-height:1.34;margin:24px 0 10px}p{margin:12px 0 17px}.count{display:inline-grid;place-items:center;font:800 17px system-ui;margin-right:8px;background:#ebf1ff;color:#2e60c5;border-radius:11px;width:35px;height:35px;vertical-align:middle}.math{font:1.14em Georgia,'Times New Roman',serif;white-space:nowrap;color:#2e569d}.formula{font:800 clamp(25px,3.2vw,35px)/1.4 Georgia,serif;white-space:nowrap;overflow-x:auto;text-align:center;background:#eef3ff;color:#2c5ab2;border:1px solid #dbe7ff;border-radius:16px;padding:16px;margin:20px 0}.formula.violet{background:#f2eafd;color:#6e49b9;border-color:#e7daf9}.formula.green{background:#e5f6ee;color:#0e7e64;border-color:#ceeadd}.formula.compact{font-size:clamp(22px,2.6vw,28px);padding:12px;margin:13px 0}.callout{border-left:5px solid #346ddd;border-radius:0 13px 13px 0;padding:16px 20px;background:#eaf2ff;margin:20px 0}.callout.green{border-color:#11a07d;background:#e5f7ed}.callout.warn{border-color:#e1a14a;background:#fff3e2}.cards2,.cards3{display:grid;gap:14px;margin:17px 0}.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{padding:20px;border-radius:18px;border:1px solid #dce7f3;background:#f8faff;min-width:0}.tile h3{margin:7px 0 5px;font-size:18px}.tile p:last-child{margin-bottom:0}.tile-symbol{display:grid;place-items:center;width:53px;height:53px;border-radius:15px;font:800 31px Georgia,serif}.tile-symbol.blue{background:#e2eeff;color:#2558b5}.tile-symbol.purple{background:#ece6ff;color:#744dbc}.tile-symbol.teal{background:#ddf5ef;color:#0e8069}.flow-diagram{display:flex;align-items:center;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px auto}.flow-diagram>div{min-width:155px;padding:19px;background:#eaf1ff;border:1px solid #cbdcf7;border-radius:15px;text-align:center}.flow-diagram>div.accent{background:#e5f8f0;border-color:#b8e6d3}.flow-diagram>div small{display:block;font-size:12px;color:#65718a}.flow-diagram strong{font:800 39px Georgia,serif;color:#2b5ab4}.flow-diagram>div.accent strong{color:#0c7f67}.flow-diagram>span{font-size:27px;color:#617ca7;font-weight:900}.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.compare>div{padding:17px;border:1px solid #e0e7f3;background:#f9fbff;border-radius:15px}.compare strong{display:block;color:#2e529b;font:800 25px Georgia,serif;margin-top:12px}.compare p{font-size:14px;color:#5c6d85;margin-bottom:0}.tag{display:inline-block;background:#e3edff;color:#2c5aa9;border-radius:8px;padding:3px 9px;font-size:12px;font-weight:900}.tag.violet{background:#f0e8ff;color:#7649b5}.tag.teal{background:#def6ed;color:#0d8065}.worked{display:grid;gap:9px;margin:19px 0}.worked>div{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;padding:17px 19px;background:#f7faff;border:1px solid #dfebf8;border-radius:13px}.worked b{color:#285baa}.worked strong{color:#7954b5;text-align:right;font:800 28px Georgia,serif}.worked p{grid-column:1/-1;margin:0;color:#60708a;font-size:14px}.steps-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}.steps-strip>div{padding:16px 8px;background:#eaf1ff;border:1px solid #d4e1f8;border-radius:14px;text-align:center;min-width:0}.steps-strip small{display:block;font-size:12px;color:#526a90}.steps-strip b{display:block;color:#2758b2;font:800 clamp(16px,2vw,22px) Georgia,serif;margin-top:8px;overflow-wrap:anywhere}.steps-strip>.result{background:#e8f8ef;border-color:#bfe8d3}.steps-strip>.result b{color:#0d8868}.table-wrap{overflow-x:auto;border:1px solid #e2e9f4;border-radius:15px;margin:17px 0}table{width:100%;min-width:670px;border-collapse:collapse;font-size:15px;text-align:left}th,td{padding:13px 14px;border-bottom:1px solid #e6edf5}th{background:#edf3fd;color:#34568d}tbody tr:nth-child(even){background:#fbfcff}tbody tr:last-child td{border-bottom:0}.lab{border:1px solid #d9e5f5;background:linear-gradient(135deg,#edf4ff,#fbf9ff);padding:clamp(16px,3vw,25px);border-radius:21px;margin:24px 0}.lab-heading{display:flex;align-items:center;justify-content:space-between;gap:9px}.lab-heading h3{margin:0}.lab-id{font-size:11px;font-weight:900;letter-spacing:.08em;color:#6c5ca6;background:white;padding:6px 10px;border:1px solid #e0daf7;border-radius:8px;white-space:nowrap}.controls{display:flex;gap:17px;align-items:flex-end;flex-wrap:wrap;margin:17px 0}.controls label{display:block;flex:1 1 200px;min-width:0;font-weight:800;color:#435a80;font-size:14px}.controls input[type=range]{display:block;width:100%;accent-color:#456bd9;margin-top:12px;cursor:pointer}.controls input[type=text],.controls select{display:block;margin-top:8px;width:100%;padding:11px;border:1px solid #bfd0e7;border-radius:11px;background:white;color:#203859}.controls output{color:#275ec9;font-weight:900}.lab-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;align-items:stretch}.svg-card{background:white;border:1px solid #d7e4f4;border-radius:17px;padding:13px;margin:0}.svg-card svg{display:block;width:100%;height:auto;max-height:350px}.svg-card figcaption{font-size:13px;color:#64738b;text-align:center;margin:8px 4px}.readouts{display:flex;flex-direction:column;gap:12px}.readout{padding:21px;background:white;border:1px solid #dae5f4;border-radius:15px;flex:1;display:flex;flex-direction:column;justify-content:center}.readout small{color:#687a92;font-size:13px;font-weight:750}.readout b{font:800 clamp(25px,3vw,38px) Georgia,serif;color:#2c5cb5;margin:5px 0}.readout span{font-size:14px;color:#667992}.readout.violet b{color:#7855bb}.lab-status{border-radius:13px;background:#e2f6ed;color:#146d5b;padding:13px 16px;margin-top:15px;line-height:1.52}.lab-status.warning{background:#fff1e3;color:#994c30}.reverse-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.reverse-flow>div{border:1px solid #d6e3f5;border-radius:15px;background:white;padding:16px;text-align:center;min-width:0}.reverse-flow .accent{background:#e8f7ef;border-color:#c4e8d5}.reverse-flow small{display:block;font-size:12px;color:#566b84}.reverse-flow b{display:block;margin-top:8px;color:#2957b2;font:800 clamp(18px,2.4vw,27px)/1.3 Georgia,serif;overflow-wrap:anywhere}.reverse-flow .accent b{color:#078363}.muted{color:#61718d}.small{font-size:14px}.mistake{border-left:4px solid #e3a257;padding:13px 19px;margin:13px 0;background:#fff7ee;border-radius:0 13px 13px 0}.mistake b{color:#9c5d28}.mistake p{margin:5px 0}.question-grid{display:grid;gap:15px}.question{border:1px solid #dce6f3;border-radius:17px;padding:21px;background:#fcfdff}.question h3{font-size:18px;margin:0 0 15px;line-height:1.5}.qnum{display:inline-grid;place-items:center;background:#e9edff;color:#6b50be;font:800 13px system-ui;border-radius:9px;min-width:34px;height:31px;margin-right:9px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answer{border:1px solid #c7d6ed;border-radius:10px;background:white;color:#374c6d;padding:12px 13px;text-align:left;line-height:1.5}.answer:hover{background:#f0f5ff}.answer.selected{background:#e9efff;border-color:#3965d2;color:#2452a5;font-weight:800}.answer-label{font-weight:750;color:#50617e;font-size:14px;display:block;max-width:360px}.number-answer{display:block;width:100%;margin-top:8px;padding:12px 14px;border-radius:11px;background:white;border:1px solid #bdcde6;color:#253857}.question-actions{display:flex;align-items:center;gap:12px;margin:12px 0;flex-wrap:wrap}.question-state{font-size:13px;color:#667894;font-weight:750}.question-state.state-good{color:#0b7b59}.question-state.state-bad{color:#b15435}.feedback{display:none;border-radius:11px;padding:13px 15px;margin:8px 0 14px;font-size:15px}.feedback.good{display:block;background:#e2f7eb;color:#0c775b}.feedback.bad{display:block;background:#ffede8;color:#a04432}.feedback.neutral{display:block;background:#eff2fa;color:#56667f}.fallback-answer{border-top:1px dashed #d4dff0;padding-top:9px;font-size:14px;color:#5c6b85}.fallback-answer summary{cursor:pointer;font-weight:800}.fallback-answer p{margin:10px 0}.quiz-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:20px}.btn{font-size:14px;font-weight:850;border:1px solid #2e61d6;background:#2e61d6;color:white;border-radius:11px;padding:11px 16px;cursor:pointer}.btn:hover{filter:brightness(.95)}.btn-outline{border-color:#b9cce8;background:white;color:#2c5db4}.score{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin-left:auto;background:#1d316a;color:white;border-radius:14px;padding:12px 16px}.score span{font-size:12px;color:#d1dcf7}.score b{font-size:22px}.score small{font-size:12px;color:#d7e2ff;max-width:160px}.summary-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:17px 0}.summary-grid>div{padding:16px;background:#f3f7ff;border:1px solid #dce6f4;border-radius:14px}.summary-grid small{display:block;color:#67778f;font-size:12px}.summary-grid strong{display:block;font:800 25px Georgia,serif;color:#2657ae;margin-top:8px;white-space:nowrap}.bottom-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #e4eaf3;padding-top:19px;margin-top:24px}.bottom-nav a,.bottom-actions a{font-weight:850;text-decoration:none;font-size:14px}.bottom-actions{display:flex;align-items:center;gap:17px;flex-wrap:wrap;margin-top:19px}.footer{background:#152649;padding:25px 16px;color:#d2dffa;text-align:center;font-size:13px}
+@media(max-width:950px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:570px}.compare,.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-grid{grid-template-columns:1fr}.readouts{flex-direction:row}.readout{min-width:0}.score{margin-left:0}}
+@media(max-width:600px){body{font-size:16px}.container{width:min(100% - 24px,1150px)}.navline{align-items:flex-start;padding:12px 0;flex-direction:column}.topbar nav{gap:12px}.topbar nav a{font-size:12px}.hero-grid{padding:38px 0 46px;gap:20px}.hero-visual{padding:15px}.hero h1{font-size:51px}.hero-examples{grid-template-columns:1fr}.section{padding:20px}.cards2,.cards3,.answers,.compare,.summary-grid,.reverse-flow{grid-template-columns:1fr}.worked>div{grid-template-columns:1fr}.worked strong{text-align:left}.flow-diagram>div{min-width:110px;flex:1 1 120px}.flow-diagram>span{font-size:19px}.lab-heading{align-items:flex-start;flex-direction:column}.readouts{flex-direction:column}.steps-strip{grid-template-columns:1fr 1fr}.steps-strip small{font-size:10px}.steps-strip b{font-size:17px}.score{width:100%}.bottom-nav{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:white;font-size:12.5pt;line-height:1.5}.topbar,.toc,.controls,.quiz-actions,.question-actions,.bottom-actions,.bottom-nav{display:none!important}.hero{color:#203456!important;background:#f0f4fa!important}.hero-grid{display:block;padding:15px 0}.hero-visual{display:none}.hero h1{font-size:42px}.hero-lead,.eyebrow{color:#243656!important}.section{box-shadow:none;padding:14px;border:1px solid #e5e5e5;break-inside:auto}.question,.tile,.svg-card,.worked>div{break-inside:avoid}.lab{background:#f5f5f5}.lab-status{background:#eee!important;color:#333!important}.fallback-answer{display:block}.fallback-answer:not([open]) p{display:block!important}.answers .answer{color:#333;background:white}.footer{background:white;color:#555}h2,h3{break-after:avoid}.formula{white-space:normal}.table-wrap{overflow:visible}table{min-width:0}}
+
+</style></head>
+<body id="top">
+<header class="topbar"><div class="container navline"><a class="brand" href="../index.html"><span class="brand-icon">∑</span> АЛГЕБРА · ПОЛНЫЙ КУРС</a><nav aria-label="Главная навигация"><a href="#concept">Теория</a><a href="#lab-area">Лаборатории</a><a href="#quiz">Задания</a><a class="nav-prev" href="algebra_09.html">Урок 9</a></nav></div></header>
+<section class="hero"><div class="container hero-grid"><div><div class="eyebrow">Часть I · Глава I · Дополнительная тема · Урок 10</div>
+<h1>Формулы</h1><p class="hero-lead">Как записать целое семейство задач одним равенством? Учимся видеть закономерность, вычислять по формуле и находить неизвестную величину.</p>
+<div class="hero-pills"><span>Буквенные равенства</span><span>3 лаборатории</span><span>12 заданий</span><span>Работает без интернета</span></div>
+</div><div class="hero-visual" aria-label="Одна формула помогает вычислить расстояние при различных скоростях и времени"><small>ОДНО ПРАВИЛО, МНОГО РЕЗУЛЬТАТОВ</small><div class="hero-formula">s = v · t</div><div class="hero-examples"><div><span>v = 40 км/ч</span><span>t = 2 ч</span><b>s = 80 км</b></div><div><span>v = 60 км/ч</span><span>t = 3 ч</span><b>s = 180 км</b></div></div><div class="hero-caption">Сохраняется способ вычисления, меняются только исходные данные.</div></div></div></section>
+<main class="container page">
+<div class="intro"><strong>Вспомним предыдущий урок.</strong> Мы уже переводили условия задач на язык алгебры и составляли уравнения для поиска неизвестного числа. Теперь научимся записывать общую связь между несколькими величинами. Такую связь можно применять снова и снова, не создавая каждый раз новое правило.</div>
+<nav class="toc" aria-label="Разделы урока"><a href="#concept">01 · Идея</a><a href="#definition">02 · Определение</a><a href="#substitution">03 · Подстановка</a><a href="#transform">04 · Преобразование</a><a href="#examples">05 · Примеры</a><a href="#limits">06 · Ограничения</a><a href="#lab-area">07 · Лаборатории</a><a href="#mistakes">08 · Ошибки</a><a href="#quiz">09 · Проверка</a><a href="#summary">10 · Итоги</a></nav>
+<section class="section" id="concept"><div class="section-kicker">01 / Задача, из которой рождается правило</div><h2><span class="count">1</span> Зачем нам нужны формулы?</h2>
+<p>Архиву необходимо заказать одинаковые коробки для документов. В одну коробку помещается 40 папок. Сколько папок поместится в трёх, пяти или десяти коробках? Для каждого случая можно составлять отдельное вычисление: 40 · 3 = 120, 40 · 5 = 200, 40 · 10 = 400. Но в устройстве всех этих задач есть одно и то же правило: количество коробок умножается на вместимость одной коробки.</p>
+<p>Обозначим число коробок буквой <span class="math">n</span>, вместимость одной коробки буквой <span class="math">c</span>, а общее количество папок буквой <span class="math">N</span>. Вместо множества отдельных вычислений запишем одно буквенное равенство:</p>
+<div class="formula">N = c · n</div>
+<div class="flow-diagram" aria-label="Вместимость одной коробки умножается на количество коробок, получается общее число папок"><div><small>Папок в коробке</small><strong>c</strong></div><span>×</span><div><small>Коробок</small><strong>n</strong></div><span>=</span><div class="accent"><small>Всего папок</small><strong>N</strong></div></div>
+<p>Теперь неизвестными могут быть любые из трёх величин. Если известны вместимость и количество коробок, найдём общий объём хранения. Если известны общее число папок и вместимость, выясним, сколько коробок потребуется, при условии, что папки размещаются полностью и коробки одинаковы. В последнем случае деление может дать нецелое число, и тогда для реального заказа потребуется округление вверх.</p>
+<div class="callout green"><strong>Главная идея.</strong> Формула позволяет записать общее правило для целого класса ситуаций, в которых сохраняется одна и та же связь величин.</div>
+</section>
+<section class="section" id="definition"><div class="section-kicker">02 / Математический язык</div><h2><span class="count">2</span> Что называется формулой?</h2>
+<p><strong>Формула</strong> представляет собой математическое равенство, которое в компактном виде выражает зависимость, закономерность или правило связи между величинами. Буквы в ней обозначают числа, которые могут принимать разные значения в пределах заданных условий. Например, формула <span class="math">s = vt</span> связывает пройденное расстояние <span class="math">s</span>, постоянную скорость <span class="math">v</span> и время движения <span class="math">t</span>.</p>
+<div class="cards3"><article class="tile"><div class="tile-symbol blue">s</div><h3>Расстояние</h3><p>Какой путь пройден за рассматриваемый промежуток времени.</p></article><article class="tile"><div class="tile-symbol purple">v</div><h3>Скорость</h3><p>Какое расстояние тело проходит за единицу времени, если скорость постоянна.</p></article><article class="tile"><div class="tile-symbol teal">t</div><h3>Время</h3><p>Как долго продолжалось движение.</p></article></div>
+<div class="formula violet">s = v · t</div>
+<p>Не каждое равенство с буквами автоматически является формулой изучаемой ситуации. Например, <span class="math">2x + 3 = 11</span> обычно задаёт отдельное уравнение, в котором нужно найти <span class="math">x</span>. А запись <span class="math">S = ab</span> выражает общую формулу площади прямоугольника. При известных сторонах эта формула превращается в числовое равенство; при неизвестной стороне из неё можно составить уравнение.</p>
+<p>Мы уже знакомы с <strong>тождеством</strong>, то есть равенством, которое выполняется при всех допустимых значениях переменных. Формула может задавать тождественное математическое соотношение в заданных условиях, например формула периметра прямоугольника <span class="math">P = 2(a + b)</span>. Но само слово «формула» сообщает прежде всего о её назначении: описать связь величин. Формулы физики, например, дополнительно опираются на условия применимости самой физической модели.</p>
+<div class="compare"><div><span class="tag">Выражение</span><strong>3x + 2</strong><p>Позволяет вычислить число, если задано x, но не утверждает равенства.</p></div><div><span class="tag violet">Уравнение</span><strong>3x + 2 = 17</strong><p>Требует определить, какие значения x делают равенство верным.</p></div><div><span class="tag teal">Формула</span><strong>C = pn</strong><p>Задаёт общее правило вычисления стоимости C по цене p и количеству n.</p></div></div>
+</section>
+<section class="section" id="substitution"><div class="section-kicker">03 / Первое практическое действие</div><h2><span class="count">3</span> Как вычислять по формуле?</h2>
+<p>Пусть длина прямоугольника равна 8 сантиметрам, ширина равна 5 сантиметрам. Чтобы найти его <strong>площадь</strong>, то есть размер поверхности, запишем формулу <span class="math">S = ab</span>. В этой записи <span class="math">a</span> обозначает длину, <span class="math">b</span> ширину, <span class="math">S</span> площадь. Подстановка представляет собой замену букв известными числами.</p>
+<div class="worked"><div><b>Шаг 1. Записываем формулу.</b><strong>S = ab</strong><p>Сначала определяем, какие величины связаны правилом.</p></div><div><b>Шаг 2. Подставляем значения.</b><strong>S = 8 · 5</strong><p>Вместо букв a и b ставим числа в соответствующих единицах.</p></div><div><b>Шаг 3. Вычисляем.</b><strong>S = 40 см²</strong><p>Умножение сантиметров на сантиметры даёт квадратные сантиметры.</p></div></div>
+<p>Очень важно не смешивать значение величины и её единицу измерения. Если длину указали в метрах, а ширину в сантиметрах, сначала переводят обе длины в одинаковые единицы. Например, 2 м и 50 см можно записать как 2 м и 0,5 м. Площадь тогда равна <span class="math">1 м²</span>.</p>
+<div class="callout warn"><strong>Внимание.</strong> Скобки при подстановке бывают необходимы. Для формулы <span class="math">y = x²</span> при <span class="math">x = −3</span> получаем <span class="math">y = (−3)² = 9</span>, а не −9.</div>
+</section>
+<section class="section" id="transform"><div class="section-kicker">04 / Учимся искать неизвестную величину</div><h2><span class="count">4</span> Как выразить одну букву через другие?</h2>
+<p>Иногда значение величины, стоящей слева, уже известно, а найти требуется число, входящее в правую часть. Допустим, периметр прямоугольника <span class="math">P</span> равен 34 сантиметрам, а его ширина <span class="math">b</span> равна 7 сантиметрам. Длину <span class="math">a</span> мы не знаем. Формула <span class="math">P = 2(a + b)</span> остаётся верной и позволяет найти эту длину.</p>
+<p><strong>Выразить величину из формулы</strong> означает получить равносильное равенство, где нужная величина находится одна в одной из частей. Здесь мы применяем те же правила, что использовали в предыдущих уроках при решении линейных уравнений.</p>
+<div class="steps-strip"><div><small>Исходная формула</small><b>P = 2(a + b)</b></div><div><small>Делим на 2</small><b>P/2 = a + b</b></div><div><small>Вычитаем b</small><b>a = P/2 − b</b></div><div class="result"><small>Подставляем</small><b>a = 17 − 7 = 10</b></div></div>
+<p>Ответ: длина прямоугольника составляет 10 см. Проверим результат в исходной формуле: <span class="math">2 · (10 + 7) = 34</span>. Изменение формы записи позволило перейти от вычисления периметра к вычислению стороны, не придумывая нового правила.</p>
+<div class="cards2"><div class="tile"><h3>Из расстояния и времени найдём скорость</h3><div class="formula compact">s = vt → v = s/t</div><p>Если за 3 часа поезд прошёл 180 км с постоянной скоростью, то <span class="math">v = 180/3 = 60 км/ч</span>. При вычислении скорости <span class="math">v = s/t</span> необходимо <span class="math">t ≠ 0</span>.</p></div><div class="tile"><h3>Из стоимости найдём количество</h3><div class="formula compact">C = pn → n = C/p</div><p>Если 6 одинаковых билетов стоят 900 рублей, цена одного билета равна <span class="math">p = 900/6 = 150</span> рублей. Для вычисления количества через <span class="math">C/p</span> цена <span class="math">p</span> должна быть ненулевой.</p></div></div>
+</section>
+<section class="section" id="examples"><div class="section-kicker">05 / Разные задачи, один язык</div><h2><span class="count">5</span> Формулы в геометрии, движении и повседневных расчётах</h2>
+<h3>Пример 1. Площадь и периметр прямоугольника</h3><p>Один и тот же прямоугольник характеризуется разными величинами. <strong>Площадь</strong> показывает, сколько единичных квадратов помещается внутри фигуры. <strong>Периметр</strong> представляет собой общую длину её границы. Поэтому формулы различаются: <span class="math">S = ab</span> и <span class="math">P = 2(a + b)</span>. Путать их нельзя, даже если в обеих встречаются те же буквы.</p>
+<div class="cards2"><div class="tile"><h3>Площадь</h3><div class="formula compact">S = ab</div><p>Стороны 6 см и 4 см. Площадь равна <span class="math">24 см²</span>.</p></div><div class="tile"><h3>Периметр</h3><div class="formula compact violet">P = 2(a + b)</div><p>Стороны 6 см и 4 см. Периметр равен <span class="math">20 см</span>.</p></div></div>
+<h3>Пример 2. Расстояние при постоянной скорости</h3><p>Пешеход движется с постоянной скоростью 4 км/ч. За 2,5 часа он пройдёт <span class="math">s = 4 · 2,5 = 10 км</span>. Если скорость или направление движения меняются, для описания всей поездки этой простой формулы с одним постоянным <span class="math">v</span> может оказаться недостаточно. Важно заранее понимать, что именно предполагает математическая модель.</p>
+<div class="formula green">s = vt, если v постоянно на рассматриваемом участке</div>
+<h3>Пример 3. Стоимость покупок</h3><p>Пять одинаковых альбомов по 80 рублей стоят <span class="math">C = 80 · 5 = 400</span> рублей. Здесь <span class="math">C = pn</span>, где <span class="math">p</span> означает цену одной вещи, а <span class="math">n</span> количество вещей. Это правило предполагает одинаковую цену каждого экземпляра и отсутствие дополнительных расходов или скидок.</p>
+<h3>Пример 4. Находим длину по площади</h3><p>Площадь прямоугольника равна 54 м², а ширина составляет 6 м. В формуле <span class="math">S = ab</span> требуется выразить <span class="math">a</span>: делим обе части на <span class="math">b</span>, если <span class="math">b ≠ 0</span>, и получаем <span class="math">a = S/b</span>. Отсюда <span class="math">a = 54/6 = 9 м</span>. Проверка: <span class="math">9 · 6 = 54 м²</span>.</p>
+</section>
+<section class="section" id="limits"><div class="section-kicker">06 / Где заканчивается действие правила</div><h2><span class="count">6</span> Условия применимости и единицы измерения</h2>
+<p>Формула не освобождает нас от проверки исходных условий. При записи <span class="math">S = ab</span> для реального прямоугольника обычно рассматриваются положительные длины сторон. В математике можно исследовать и более общие буквенные равенства, но отрицательная длина стороны обычного прямоугольника не имеет смысла.</p>
+<div class="table-wrap"><table><thead><tr><th>Формула</th><th>Что означает</th><th>Важное условие</th><th>Единицы</th></tr></thead><tbody>
+<tr><td><b>S = ab</b></td><td>Площадь прямоугольника</td><td>a &gt; 0, b &gt; 0</td><td>м · м = м²</td></tr>
+<tr><td><b>P = 2(a + b)</b></td><td>Периметр прямоугольника</td><td>a и b в одинаковых единицах длины</td><td>м</td></tr>
+<tr><td><b>s = vt</b></td><td>Путь при постоянной скорости</td><td>v и t согласованы; t ≥ 0</td><td>км/ч · ч = км</td></tr>
+<tr><td><b>v = s/t</b></td><td>Скорость по пути и времени</td><td>t &gt; 0 для данной физической задачи</td><td>км/ч</td></tr>
+<tr><td><b>C = pn</b></td><td>Стоимость одинаковых товаров</td><td>n целое, n ≥ 0; p ≥ 0</td><td>руб.</td></tr>
+</tbody></table></div>
+<p>Важно различать <strong>математические ограничения</strong> и <strong>ограничения смысла задачи</strong>. Деление на ноль математически запрещено всегда. А требование, чтобы число коробок было целым, связано с тем, что в рассматриваемой ситуации нельзя заказать треть коробки как отдельную упаковку.</p>
+</section>
+<section class="section" id="lab-area"><div class="section-kicker">07 / Интерактивный практикум</div><h2><span class="count">7</span> Три лаборатории: исследуем формулы самостоятельно</h2>
+<p>Меняйте входные данные и наблюдайте, как одно буквенное равенство связывает разные величины. В каждой лаборатории отображаются не только числа, но и причина полученного результата. Если JavaScript отключён, приведённые выше объяснения и примеры останутся доступны.</p>
+<div class="lab" id="rectLab"><div class="lab-heading"><h3>Лаборатория 1. Один прямоугольник, две формулы</h3><span class="lab-id">ГЕОМЕТРИЯ</span></div>
+<p>Меняйте длину и ширину. Площадь изменяется как произведение сторон, а периметр как удвоенная сумма. Проследите, что фигуры с одинаковым периметром могут иметь разную площадь.</p>
+<div class="controls"><label>Длина a: <output id="rectAOut">6</output> см<input id="rectA" type="range" min="1" max="12" step="1" value="6"></label><label>Ширина b: <output id="rectBOut">4</output> см<input id="rectB" type="range" min="1" max="10" step="1" value="4"></label></div>
+<div class="lab-grid"><figure class="svg-card"><svg id="rectSVG" viewBox="0 0 600 305" role="img" aria-label="Прямоугольник на сетке из единичных квадратов; размер меняется ползунками"><rect x="148" y="59" width="276" height="178" fill="#b9dbfa" stroke="#2c66c1" stroke-width="4" rx="2"/><text x="286" y="149" text-anchor="middle" font-size="26" font-weight="800" fill="#204b90">6 × 4</text></svg><figcaption>Клетка соответствует квадрату со стороной 1 см.</figcaption></figure><div class="readouts"><div class="readout"><small>Площадь, S = ab</small><b id="rectArea">24 см²</b><span id="rectAreaWork">6 · 4 = 24</span></div><div class="readout violet"><small>Периметр, P = 2(a + b)</small><b id="rectPerim">20 см</b><span id="rectPerimWork">2 · (6 + 4) = 20</span></div></div></div>
+<div class="lab-status" id="rectNote">Если увеличить одну сторону при неизменной другой, и площадь, и периметр возрастут.</div></div>
+<div class="lab" id="motionLab"><div class="lab-heading"><h3>Лаборатория 2. Как из скорости и времени получается расстояние</h3><span class="lab-id">ДВИЖЕНИЕ</span></div>
+<p>Выберите постоянную скорость и время движения. Точка на диаграмме показывает пройденный путь, а прямая изображает все возможные расстояния при той же скорости. По горизонтали время в часах, по вертикали расстояние в километрах.</p>
+<div class="controls"><label>Скорость v: <output id="speedOut">40</output> км/ч<input id="speed" type="range" min="10" max="100" step="10" value="40"></label><label>Время t: <output id="timeOut">3</output> ч<input id="time" type="range" min="0" max="6" step="0.5" value="3"></label></div>
+<div class="lab-grid"><figure class="svg-card"><svg id="motionSVG" viewBox="0 0 660 360" role="img" aria-label="График зависимости расстояния от времени при постоянной скорости"><line x1="64" y1="305" x2="625" y2="305" stroke="#8097b6" stroke-width="3"/><line x1="64" y1="305" x2="64" y2="26" stroke="#8097b6" stroke-width="3"/><path d="M64 305L330 170L596 35" stroke="#7752d0" stroke-width="4" fill="none"/><circle cx="330" cy="170" r="8" fill="#0fa48b" stroke="white" stroke-width="3"/></svg><figcaption>Линия обновляется при изменении скорости. Масштаб по осям фиксирован.</figcaption></figure><div class="readouts"><div class="readout"><small>Формула</small><b>s = vt</b><span id="motionWork">40 · 3 = 120</span></div><div class="readout violet"><small>Пройденный путь</small><b id="motionDistance">120 км</b><span>Длина пути при постоянной скорости</span></div></div></div>
+<div class="lab-status" id="motionNote">При постоянной скорости путь растёт прямо пропорционально времени.</div></div>
+<div class="lab" id="reverseLab"><div class="lab-heading"><h3>Лаборатория 3. Превращаем формулу в уравнение</h3><span class="lab-id">АЛГЕБРА</span></div>
+<p>Выберите, какую величину требуется найти. Учебник покажет, какое преобразование равенства нужно выполнить и где необходимо исключить деление на ноль.</p>
+<div class="controls"><label>Задача<select id="reverseCase"><option value="length">Длина прямоугольника по периметру и ширине</option><option value="speed">Скорость по пути и времени</option><option value="time">Время по пути и скорости</option><option value="price">Цена одного товара по стоимости и количеству</option></select></label></div>
+<div class="controls"><label id="reverseFirstLabel" for="reverseFirst">Периметр P, см<input id="reverseFirst" type="text" inputmode="decimal" value="34"></label><label id="reverseSecondLabel" for="reverseSecond">Ширина b, см<input id="reverseSecond" type="text" inputmode="decimal" value="7"></label></div>
+<div class="reverse-flow"><div><small>Исходное равенство</small><b id="reverseOriginal">P = 2(a + b)</b></div><div><small>Выражаем неизвестную</small><b id="reverseRearranged">a = P/2 − b</b></div><div class="accent"><small>Результат</small><b id="reverseResult">a = 10 см</b></div></div>
+<div class="lab-status" id="reverseStatus" role="status" aria-live="polite">34/2 − 7 = 10. Проверка: 2 · (10 + 7) = 34 см.</div><p class="small muted">В полях можно вводить числа с запятой или точкой. При недопустимых значениях вычисление не производится.</p></div>
+</section>
+<section class="section" id="mistakes"><div class="section-kicker">08 / Как рассуждать без ошибок</div><h2><span class="count">8</span> Типичные ошибки при работе с формулами</h2>
+<div class="mistake"><b>Путаница площади и периметра.</b><p>Запись <span class="math">S = 2(a + b)</span> для площади прямоугольника неверна. Так вычисляют периметр <span class="math">P</span>. У площади другая единица измерения: квадратные сантиметры или квадратные метры.</p></div>
+<div class="mistake"><b>Неправильное раскрытие скобок.</b><p>Из <span class="math">P = 2(a + b)</span> следует <span class="math">P = 2a + 2b</span>, а не <span class="math">2a + b</span>. Удвоить нужно каждое слагаемое в скобках.</p></div>
+<div class="mistake"><b>Деление без проверки знаменателя.</b><p>Прежде чем писать <span class="math">t = s/v</span>, нужно оговорить <span class="math">v ≠ 0</span>. Если скорость равна нулю, формула не даёт возможности найти время по пройденному нулевому пути таким делением.</p></div>
+<div class="mistake"><b>Число без единицы и без смысла.</b><p>Получив из <span class="math">s = vt</span> число 60, требуется уточнить, идёт ли речь о километрах или метрах. Затем полезно проверить ответ исходной формулой и оценить, подходит ли он для реальной задачи.</p></div>
+<div class="callout"><strong>Универсальный приём самопроверки.</strong> Прочитайте обозначения букв, проверьте единицы, подставьте найденные значения в исходную формулу и убедитесь, что результат не противоречит условиям задачи.</div>
+</section>
+<section class="section" id="quiz"><div class="section-kicker">09 / Проверим понимание</div><h2><span class="count">9</span> Двенадцать заданий с автоматической проверкой</h2>
+<p>Задания охватывают чтение формул, вычисления, преобразования и смысл результата. При числовом ответе можно использовать запятую или точку. После проверки появляется пояснение и обновляется общий счётчик. Если JavaScript отключён, ответы и полные объяснения открываются вручную.</p>
+<noscript><div class="callout warn">JavaScript отключён. Кнопки автоматической проверки не работают, но ответы и пояснения доступны внутри каждого задания по ссылке «Показать правильный ответ и объяснение».</div></noscript>
+<div class="question-grid"><article class="question" data-kind="choice" data-correct="1" data-number="1">
+    <h3><span class="qnum">01</span>Какой записью выражается площадь прямоугольника со сторонами a и b?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">S = a + b</button><button type="button" class="answer" aria-pressed="false" data-choice="1">S = ab</button><button type="button" class="answer" aria-pressed="false" data-choice="2">P = 2ab</button><button type="button" class="answer" aria-pressed="false" data-choice="3">S = 2(a + b)</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: S = ab.</strong> Площадь прямоугольника равна произведению длины и ширины: S = ab. Выражение 2(a + b) относится к периметру.</p></details>
+    </article><article class="question" data-kind="number" data-correct="22" data-number="2">
+    <h3><span class="qnum">02</span>Чему равен периметр прямоугольника со сторонами 7 см и 4 см? Ответ в сантиметрах.</h3>
+    <label class="answer-label" for="answer-2">Ваш ответ (число)<input id="answer-2" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 22.</strong> Подставляем значения в P = 2(a + b): P = 2 · (7 + 4) = 22 см.</p></details>
+    </article><article class="question" data-kind="number" data-correct="30" data-number="3">
+    <h3><span class="qnum">03</span>По формуле s = vt найдите расстояние, если v = 12 км/ч, t = 2,5 ч. Ответ в километрах.</h3>
+    <label class="answer-label" for="answer-3">Ваш ответ (число)<input id="answer-3" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 30.</strong> Подставляем числа: s = 12 · 2,5 = 30 км. Единицы км/ч умножаем на ч, остаются километры.</p></details>
+    </article><article class="question" data-kind="choice" data-correct="1" data-number="4">
+    <h3><span class="qnum">04</span>Что именно формула сообщает, в отличие от отдельного числового выражения?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">Только одно готовое число</button><button type="button" class="answer" aria-pressed="false" data-choice="1">Правило связи величин, записанное равенством</button><button type="button" class="answer" aria-pressed="false" data-choice="2">Всегда неизвестное число</button><button type="button" class="answer" aria-pressed="false" data-choice="3">Только результат сложения</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: Правило связи величин, записанное равенством.</strong> Формула выражает связь величин посредством равенства. Например, s = vt связывает расстояние, скорость и время.</p></details>
+    </article><article class="question" data-kind="number" data-correct="24" data-number="5">
+    <h3><span class="qnum">05</span>Автомобиль проехал 72 км за 3 часа с постоянной скоростью. Найдите скорость в км/ч.</h3>
+    <label class="answer-label" for="answer-5">Ваш ответ (число)<input id="answer-5" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 24.</strong> Из s = vt получаем v = s/t при t ≠ 0. Поэтому v = 72 / 3 = 24 км/ч.</p></details>
+    </article><article class="question" data-kind="choice" data-correct="1" data-number="6">
+    <h3><span class="qnum">06</span>Из P = 2(a + b) выразили a. Какая запись верна?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">a = P − 2b</button><button type="button" class="answer" aria-pressed="false" data-choice="1">a = P/2 − b</button><button type="button" class="answer" aria-pressed="false" data-choice="2">a = P/2 + b</button><button type="button" class="answer" aria-pressed="false" data-choice="3">a = 2P − b</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: a = P/2 − b.</strong> Делим обе части на 2: P/2 = a + b, затем вычитаем b. Получаем a = P/2 − b.</p></details>
+    </article><article class="question" data-kind="number" data-correct="45" data-number="7">
+    <h3><span class="qnum">07</span>Ширина прямоугольника 5 м, длина 9 м. Найдите площадь в квадратных метрах.</h3>
+    <label class="answer-label" for="answer-7">Ваш ответ (число)<input id="answer-7" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 45.</strong> Применяем формулу S = ab: S = 9 · 5 = 45 м².</p></details>
+    </article><article class="question" data-kind="choice" data-correct="2" data-number="8">
+    <h3><span class="qnum">08</span>Какой случай запрещает использовать вычисление v = s/t?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">s = 0</button><button type="button" class="answer" aria-pressed="false" data-choice="1">t = 2</button><button type="button" class="answer" aria-pressed="false" data-choice="2">t = 0</button><button type="button" class="answer" aria-pressed="false" data-choice="3">v = 0</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: t = 0.</strong> Делить на ноль нельзя, поэтому v = s/t требует t ≠ 0. При t = 0 запись не определена.</p></details>
+    </article><article class="question" data-kind="number" data-correct="350" data-number="9">
+    <h3><span class="qnum">09</span>Один билет стоит 50 рублей. Сколько рублей стоят 7 билетов? Используйте C = pn.</h3>
+    <label class="answer-label" for="answer-9">Ваш ответ (число)<input id="answer-9" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 350.</strong> В формуле C = pn, p = 50 рублей за билет, n = 7. Значит, C = 50 · 7 = 350 рублей.</p></details>
+    </article><article class="question" data-kind="choice" data-correct="0" data-number="10">
+    <h3><span class="qnum">10</span>Если при одинаковом времени скорость увеличилась в 2 раза, как изменится расстояние s = vt?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">Увеличится в 2 раза</button><button type="button" class="answer" aria-pressed="false" data-choice="1">Уменьшится в 2 раза</button><button type="button" class="answer" aria-pressed="false" data-choice="2">Не изменится</button><button type="button" class="answer" aria-pressed="false" data-choice="3">Увеличится на 2 км</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: Увеличится в 2 раза.</strong> При фиксированном времени t удвоение скорости v удваивает произведение vt и, следовательно, расстояние.</p></details>
+    </article><article class="question" data-kind="choice" data-correct="2" data-number="11">
+    <h3><span class="qnum">11</span>Какая формула выражает периметр квадрата со стороной a?</h3>
+    <div class="answers"><button type="button" class="answer" aria-pressed="false" data-choice="0">P = a²</button><button type="button" class="answer" aria-pressed="false" data-choice="1">P = 2a</button><button type="button" class="answer" aria-pressed="false" data-choice="2">P = 4a</button><button type="button" class="answer" aria-pressed="false" data-choice="3">P = a/4</button></div>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: P = 4a.</strong> Периметр равен сумме длин четырёх равных сторон: P = a + a + a + a = 4a.</p></details>
+    </article><article class="question" data-kind="number" data-correct="9" data-number="12">
+    <h3><span class="qnum">12</span>Периметр прямоугольника 30 см, ширина 6 см. Найдите длину в сантиметрах.</h3>
+    <label class="answer-label" for="answer-12">Ваш ответ (число)<input id="answer-12" class="number-answer" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5"></label>
+    <div class="question-actions"><button type="button" class="btn btn-outline check-one">Проверить ответ</button><span class="question-state" aria-live="polite">Не отвечено</span></div>
+    <div class="feedback" role="status" aria-live="polite"></div>
+    <details class="fallback-answer"><summary>Показать правильный ответ и объяснение</summary><p><strong>Ответ: 9.</strong> Из P = 2(a + b) следует a = P/2 − b. Подставляем: a = 30/2 − 6 = 9 см. Проверка: 2 · (9 + 6) = 30 см.</p></details>
+    </article></div>
+<div class="quiz-actions"><button type="button" class="btn" id="checkAll">Проверить все ответы</button><button type="button" class="btn btn-outline" id="resetAll">Сбросить ответы</button><div class="score" role="status" aria-live="polite"><span>Правильно решено</span><b id="score">0 из 12</b><small id="scoreText">Выберите ответы и выполните проверку.</small></div></div>
+</section>
+<section class="section" id="summary"><div class="section-kicker">10 / Что мы усвоили</div><h2><span class="count">10</span> Одна запись для множества задач</h2>
+<p>Формула выражает связь величин с помощью буквенного равенства. Она позволяет получать различные числовые результаты по одному правилу, если известны исходные данные. Мы научились читать смысл каждой буквы, подставлять числа, следить за единицами измерения и выражать из равенства неизвестную величину.</p>
+<div class="summary-grid"><div><small>Площадь прямоугольника</small><strong>S = ab</strong></div><div><small>Периметр прямоугольника</small><strong>P = 2(a + b)</strong></div><div><small>Равномерное движение</small><strong>s = vt</strong></div><div><small>Цена и количество</small><strong>C = pn</strong></div></div>
+<p>На следующем уроке «Числовые промежутки» мы научимся записывать и изображать не одно значение переменной, а целые множества допустимых значений. Это поможет точнее определять условия применения формул и в дальнейшем изучать функции.</p>
+<div class="bottom-nav"><a href="algebra_09.html">← Урок 9. Решение задач с помощью уравнений</a><a href="algebra_11.html">Урок 11. Числовые промежутки →</a></div><div class="bottom-actions"><a href="../index.html">К содержанию курса</a><a href="#top">К началу страницы ↑</a><button type="button" class="btn btn-outline" id="printLesson">Распечатать урок</button></div></section>
+</main><footer class="footer">АЛГЕБРА · Полный курс · Часть I · Урок 10 · «Формулы»</footer>
+<script>
+'use strict';
+(() => {
+  const byId = (id) => document.getElementById(id);
+  const fmt = (value) => {
+    if (!Number.isFinite(value)) return 'не определено';
+    const num = Math.abs(value) < 1e-10 ? 0 : value;
+    return new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 8, useGrouping: false}).format(num).replace(/\u00a0/g, ' ');
+  };
+  const parseNumber = (value) => {
+    const s = String(value).trim().replace(/\u2212/g, '-');
+    if (!/^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(s)) return null;
+    const v = Number(s.replace(',', '.'));
+    return Number.isFinite(v) ? v : null;
+  };
+  const svgEsc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+  // Лаборатория 1. Все клетки рисуются как настоящие квадраты.
+  const rectA = byId('rectA');
+  const rectB = byId('rectB');
+  function updateRect() {
+    const a = Number(rectA.value);
+    const b = Number(rectB.value);
+    const s = a * b;
+    const p = 2 * (a + b);
+    byId('rectAOut').textContent = fmt(a);
+    byId('rectBOut').textContent = fmt(b);
+    byId('rectArea').textContent = fmt(s) + ' см²';
+    byId('rectPerim').textContent = fmt(p) + ' см';
+    byId('rectAreaWork').textContent = `${a} · ${b} = ${s}`;
+    byId('rectPerimWork').textContent = `2 · (${a} + ${b}) = ${p}`;
+    byId('rectNote').textContent = `Прямоугольник содержит ${s} клеток площадью 1 см². Граница состоит из двух сторон по ${a} см и двух сторон по ${b} см; общая длина ${p} см.`;
+    const cell = 23;
+    const w = a * cell;
+    const h = b * cell;
+    const x = (600 - w) / 2;
+    const y = (299 - h) / 2 + 5;
+    let grid = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#d8eafd" stroke="#2864be" stroke-width="3"/>`;
+    for (let k = 1; k < a; k++) grid += `<line x1="${x+k*cell}" y1="${y}" x2="${x+k*cell}" y2="${y+h}" stroke="#81b6e9" stroke-width="1.2"/>`;
+    for (let k = 1; k < b; k++) grid += `<line x1="${x}" y1="${y+k*cell}" x2="${x+w}" y2="${y+k*cell}" stroke="#81b6e9" stroke-width="1.2"/>`;
+    grid += `<text x="300" y="${y - 15}" fill="#2c5ab0" font-size="18" text-anchor="middle" font-weight="800">a = ${a} см</text>`;
+    grid += `<text x="${x - 22}" y="${y+h/2}" fill="#2c5ab0" font-size="18" font-weight="800" text-anchor="middle" transform="rotate(-90 ${x-22} ${y+h/2})">b = ${b} см</text>`;
+    grid += `<rect x="${Math.max(x+4,258)}" y="${Math.max(y+3, y+h/2-21)}" width="84" height="38" rx="10" fill="#ffffffeb"/>`;
+    grid += `<text x="300" y="${Math.max(y+3,y+h/2-21)+25}" text-anchor="middle" fill="#14598f" font-size="19" font-weight="900">S = ${s}</text>`;
+    byId('rectSVG').innerHTML = grid;
+  }
+  [rectA,rectB].forEach(el=>el.addEventListener('input',updateRect));
+
+  // Лаборатория 2. Оси: x = 0…6 ч; y = 0…600 км.
+  const speedInput = byId('speed');
+  const timeInput = byId('time');
+  function updateMotion() {
+    const speed = Number(speedInput.value), t = Number(timeInput.value), dist = speed*t;
+    byId('speedOut').textContent = fmt(speed);
+    byId('timeOut').textContent = fmt(t);
+    byId('motionWork').textContent = `${fmt(speed)} · ${fmt(t)} = ${fmt(dist)}`;
+    byId('motionDistance').textContent = `${fmt(dist)} км`;
+    byId('motionNote').textContent = `При скорости ${fmt(speed)} км/ч за ${fmt(t)} ч пройдено ${fmt(dist)} км. При той же скорости удвоение времени приводит к удвоению расстояния.`;
+    const ox=65,oy=311, xscale=87,yscale=0.435;
+    let g = '';
+    for(let ti=0;ti<=6;ti++){
+      const x=ox+ti*xscale;
+      g += `<line x1="${x}" y1="37" x2="${x}" y2="${oy}" stroke="#e6edf8" stroke-width="1"/><text x="${x}" y="${oy+25}" fill="#5b7092" font-size="13" text-anchor="middle">${ti}</text>`;
+    }
+    for(let d=0;d<=600;d+=100){
+      const y=oy-d*yscale;
+      g += `<line x1="${ox}" y1="${y}" x2="${ox+6*xscale}" y2="${y}" stroke="#e6edf8" stroke-width="1"/><text x="${ox-15}" y="${y+4}" fill="#5b7092" font-size="13" text-anchor="end">${d}</text>`;
+    }
+    const xe=ox+6*xscale, ye=oy-(6*speed)*yscale;
+    const xp=ox+t*xscale,yp=oy-dist*yscale;
+    g += `<path d="M${ox} ${oy} H${ox+6*xscale+14} M${ox} ${oy} V20" stroke="#6880a4" stroke-width="2.5" fill="none"/>`;
+    g += `<text x="${ox+6*xscale+25}" y="${oy+4}" fill="#425b82" font-size="15">t, ч</text>`;
+    g += `<text x="${ox}" y="15" fill="#425b82" font-size="15">s, км</text>`;
+    g += `<path d="M${ox} ${oy} L${xe} ${ye}" stroke="#7553ce" stroke-width="4" fill="none"/>`;
+    g += `<path d="M${xp} ${yp} V${oy} M${ox} ${yp} H${xp}" fill="none" stroke="#0aa88a" stroke-dasharray="5 5" stroke-width="2"/>`;
+    g += `<circle cx="${xp}" cy="${yp}" r="8" fill="#0ba88d" stroke="white" stroke-width="3"/>`;
+    g += `<text x="${Math.min(570,xp+12)}" y="${Math.max(25,yp-13)}" font-weight="800" fill="#0b7f69" font-size="15">${fmt(dist)} км</text>`;
+    byId('motionSVG').innerHTML=g;
+  }
+  [speedInput,timeInput].forEach(el=>el.addEventListener('input',updateMotion));
+
+  // Лаборатория 3. Словарь задач, проверка ограничений и обратная подстановка.
+  const reverseCases = {
+    length:{labels:['Периметр P, см','Ширина b, см'],values:['34','7'],original:'P = 2(a + b)',rearranged:'a = P/2 − b',solve:(P,b)=>{
+      if(P<=0||b<=0||P<=2*b) return {error:'Для настоящего прямоугольника P > 2b, а ширина и периметр положительны.'};
+      const a=P/2-b;return {value:`a = ${fmt(a)} см`,work:`${fmt(P)}/2 − ${fmt(b)} = ${fmt(a)}. Проверка: 2 · (${fmt(a)} + ${fmt(b)}) = ${fmt(P)} см.`};
+    }},
+    speed:{labels:['Расстояние s, км','Время t, ч'],values:['180','3'],original:'s = vt',rearranged:'v = s/t',solve:(s,t)=>{
+      if(s<0||t<=0) return {error:'Расстояние не может быть отрицательным, время должно быть строго больше нуля, иначе деление невозможно.'};
+      const v=s/t; return {value:`v = ${fmt(v)} км/ч`,work:`${fmt(s)} / ${fmt(t)} = ${fmt(v)}. Проверка: ${fmt(v)} · ${fmt(t)} = ${fmt(s)} км.`};
+    }},
+    time:{labels:['Расстояние s, км','Скорость v, км/ч'],values:['180','60'],original:'s = vt',rearranged:'t = s/v',solve:(s,v)=>{
+      if(s<0||v<=0) return {error:'Путь должен быть неотрицательным, а скорость для деления должна быть положительной.'};
+      const t=s/v;return {value:`t = ${fmt(t)} ч`,work:`${fmt(s)} / ${fmt(v)} = ${fmt(t)}. Проверка: ${fmt(v)} · ${fmt(t)} = ${fmt(s)} км.`};
+    }},
+    price:{labels:['Стоимость C, руб.','Количество n, шт.'],values:['900','6'],original:'C = pn',rearranged:'p = C/n',solve:(C,n)=>{
+      if(C<0||!Number.isInteger(n)||n<=0) return {error:'Стоимость не должна быть отрицательной, а количество должно быть положительным целым числом.'};
+      const p=C/n;return {value:`p = ${fmt(p)} руб.`,work:`${fmt(C)} / ${fmt(n)} = ${fmt(p)}. Проверка: ${fmt(p)} · ${fmt(n)} = ${fmt(C)} руб.`};
+    }}
+  };
+  const reverseSelect=byId('reverseCase'), first=byId('reverseFirst'),second=byId('reverseSecond');
+  function updateReverse(){
+    const v=reverseCases[reverseSelect.value],f=parseNumber(first.value),s=parseNumber(second.value);
+    byId('reverseOriginal').textContent=v.original;
+    byId('reverseRearranged').textContent=v.rearranged;
+    const box=byId('reverseStatus');box.classList.remove('warning');
+    if(f===null||s===null){byId('reverseResult').textContent='Нет результата';box.textContent='Введите два корректных числа. Допустимы запятая или точка, например 12,5.';box.classList.add('warning');return;}
+    const ans=v.solve(f,s);
+    if(ans.error){byId('reverseResult').textContent='Недопустимые данные';box.textContent=ans.error;box.classList.add('warning');}
+    else{byId('reverseResult').textContent=ans.value;box.textContent=ans.work;}
+  }
+  reverseSelect.addEventListener('change',()=>{
+    const v=reverseCases[reverseSelect.value];
+    byId('reverseFirstLabel').firstChild.textContent=v.labels[0];
+    byId('reverseSecondLabel').firstChild.textContent=v.labels[1];
+    first.value=v.values[0];second.value=v.values[1];updateReverse();
+  });
+  [first,second].forEach(el=>el.addEventListener('input',updateReverse));
+
+  // Проверка: только явные арифметические операции. eval и Function не используются.
+  const questions=[...document.querySelectorAll('.question')];
+  function clearChecked(q){
+    q.dataset.checked='false';
+    const state=q.querySelector('.question-state');state.className='question-state';state.textContent='Не отвечено';
+    const box=q.querySelector('.feedback');box.className='feedback';box.textContent='';
+    updateScore();
+  }
+  function checkedValue(q){
+    if(q.dataset.kind==='choice') return q.dataset.selected===undefined?null:Number(q.dataset.selected);
+    return parseNumber(q.querySelector('.number-answer').value);
+  }
+  function checkQuestion(q){
+    const value=checkedValue(q);
+    const state=q.querySelector('.question-state');
+    const box=q.querySelector('.feedback');
+    if(value===null){
+      q.dataset.checked='false';
+      state.textContent='Не отвечено';state.className='question-state';
+      box.className='feedback neutral';
+      box.textContent=q.dataset.kind==='number'?'Введите корректное число. Пустой ответ и неверная числовая запись не засчитываются.':'Выберите один вариант ответа.';
+      updateScore();return;
+    }
+    const expected=Number(q.dataset.correct);
+    const isGood=q.dataset.kind==='choice'?value===expected:Math.abs(value-expected)<1e-8*Math.max(1,Math.abs(expected));
+    q.dataset.checked=isGood?'right':'wrong';
+    state.textContent=isGood?'Верно':'Неверно';state.className='question-state '+(isGood?'state-good':'state-bad');
+    const explanation=q.querySelector('.fallback-answer p').textContent.trim();
+    box.className='feedback '+(isGood?'good':'bad');
+    box.textContent=(isGood?'Верно. ':'Неверно. ')+explanation;
+    updateScore();
+  }
+  function updateScore(){
+    const right=questions.filter(q=>q.dataset.checked==='right').length;
+    const wrong=questions.filter(q=>q.dataset.checked==='wrong').length;
+    byId('score').textContent=`${right} из ${questions.length}`;
+    byId('scoreText').textContent=`Проверено: ${right+wrong}; без проверки: ${questions.length-right-wrong}.`;
+  }
+  questions.forEach(q=>{
+    q.dataset.checked='false';
+    q.querySelectorAll('.answer').forEach(b=>b.addEventListener('click',()=>{
+      q.dataset.selected=b.dataset.choice;
+      q.querySelectorAll('.answer').forEach(c=>{let chosen=c===b;c.classList.toggle('selected',chosen);c.setAttribute('aria-pressed',String(chosen));});
+      clearChecked(q);
+    }));
+    const input=q.querySelector('.number-answer');if(input)input.addEventListener('input',()=>clearChecked(q));
+    q.querySelector('.check-one').addEventListener('click',()=>checkQuestion(q));
+  });
+  byId('checkAll').addEventListener('click',()=>questions.forEach(checkQuestion));
+  byId('resetAll').addEventListener('click',()=>{
+    questions.forEach(q=>{
+      delete q.dataset.selected;
+      q.querySelectorAll('.answer').forEach(b=>{b.classList.remove('selected');b.setAttribute('aria-pressed','false');});
+      const input=q.querySelector('.number-answer');if(input)input.value='';
+      const details=q.querySelector('.fallback-answer');if(details)details.open=false;
+      clearChecked(q);
+    });
+  });
+  byId('printLesson').addEventListener('click',()=>window.print());
+  updateRect();updateMotion();updateReverse();updateScore();
+})();
+
+</script></body></html>

@@ -1,0 +1,25 @@
+'use strict';
+const examples=[
+ {title:'7 + 2 × 5',steps:[['7 + 2 × 5','Сначала умножение: 2 × 5 = 10.'],['7 + 10','Теперь сложение.'],['17','Значение выражения равно 17.']]},
+ {title:'(7 + 2) × 5',steps:[['(7 + 2) × 5','Сначала вычисляем выражение в скобках: 7 + 2 = 9.'],['9 × 5','Теперь умножение.'],['45','Значение выражения равно 45.']]},
+ {title:'24 ÷ 3 × 2',steps:[['24 ÷ 3 × 2','Деление и умножение имеют одинаковый приоритет. Выполняем действие слева: 24 ÷ 3 = 8.'],['8 × 2','Теперь умножаем 8 на 2.'],['16','Значение выражения равно 16.']]},
+ {title:'(12 − 4) ÷ 2 + 3²',steps:[['(12 − 4) ÷ 2 + 3²','Сначала скобки: 12 − 4 = 8.'],['8 ÷ 2 + 3²','Выполняем возведение в квадрат: 3² = 9.'],['8 ÷ 2 + 9','Затем деление: 8 ÷ 2 = 4.'],['4 + 9','Завершаем сложением.'],['13','Значение выражения равно 13.']]},
+ {title:'20 − 3 × (4 + 2)',steps:[['20 − 3 × (4 + 2)','Сначала скобки: 4 + 2 = 6.'],['20 − 3 × 6','Теперь умножаем: 3 × 6 = 18.'],['20 − 18','Выполняем вычитание.'],['2','Значение выражения равно 2.']]},
+ {title:'12 ÷ (5 − 5)',steps:[['12 ÷ (5 − 5)','Сначала скобки: 5 − 5 = 0.'],['12 ÷ 0','Деление на ноль не определено.'],['Значение не существует','Числовое выражение не имеет значения: деление на ноль запрещено.']]}
+];
+let exIndex=0,stepIndex=0;
+function renderStep(){const e=examples[exIndex],info=e.steps[stepIndex];document.querySelectorAll('#exampleButtons button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===exIndex)));document.getElementById('stepCounter').textContent=`Шаг ${stepIndex+1} из ${e.steps.length}`;document.getElementById('stepDisplay').textContent=info[0];document.getElementById('stepExplain').textContent=info[1];document.getElementById('stepProgress').style.width=`${100*(stepIndex+1)/e.steps.length}%`;document.getElementById('stepNext').disabled=stepIndex===e.steps.length-1;}
+const exBtns=document.getElementById('exampleButtons');examples.forEach((e,i)=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=e.title;b.addEventListener('click',()=>{exIndex=i;stepIndex=0;renderStep()});exBtns.appendChild(b)});
+document.getElementById('stepNext').addEventListener('click',()=>{if(stepIndex<examples[exIndex].steps.length-1){stepIndex++;renderStep()}});
+document.getElementById('stepReset').addEventListener('click',()=>{stepIndex=0;renderStep()});renderStep();
+const questions=[
+ {q:'Чему равно выражение 7 + 2 × 5?',choices:['45','17','25','16'],right:1,explain:'Умножение выполняют раньше сложения: 2 × 5 = 10, затем 7 + 10 = 17.'},
+ {q:'Чему равно выражение (7 + 2) × 5?',choices:['17','35','45','25'],right:2,explain:'Сначала действие в скобках: 7 + 2 = 9. Затем 9 × 5 = 45.'},
+ {q:'Чему равно 24 ÷ 3 × 2?',choices:['4','16','12','2'],right:1,explain:'Деление и умножение равноправны и выполняются слева направо: 24 ÷ 3 = 8; 8 × 2 = 16.'},
+ {q:'Чему равно (12 − 4) ÷ 2 + 3²?',choices:['13','25','10','17'],right:0,explain:'12 − 4 = 8, 3² = 9, 8 ÷ 2 = 4, 4 + 9 = 13.'},
+ {q:'Какое выражение не имеет значения в обычной арифметике?',choices:['8 − 8','12 ÷ (5 − 5)','0 × 16','14 ÷ 7'],right:1,explain:'12 ÷ (5 − 5) = 12 ÷ 0. Деление на ноль не определено; остальные выражения вычисляются.'},
+ {q:'В трёх коробках по 12 документов, ещё 7 лежат отдельно. Как записать общее количество?',choices:['3 × (12 + 7)','3 + 12 + 7','3 × 12 + 7','12 ÷ 3 + 7'],right:2,explain:'В коробках 3 × 12 = 36 документов. Прибавляем ещё 7, получаем 43.'}
+];
+const answers=Array(questions.length).fill(null);let checked=false;
+function renderQuiz(){const host=document.getElementById('quizHost');host.replaceChildren();questions.forEach((q,i)=>{const box=document.createElement('div');box.className='quiz';const title=document.createElement('h3');title.textContent=`${i+1}. ${q.q}`;box.appendChild(title);const choices=document.createElement('div');choices.className='quiz-options';q.choices.forEach((choice,j)=>{const btn=document.createElement('button');btn.type='button';btn.className='quiz-option';btn.textContent=choice;btn.setAttribute('aria-pressed',String(answers[i]===j));btn.addEventListener('click',()=>{answers[i]=j;checked=false;renderQuiz()});choices.appendChild(btn)});box.appendChild(choices);if(checked){const feedback=document.createElement('div');feedback.className=`feedback ${answers[i]===q.right?'good':'bad'}`;feedback.textContent=`${answers[i]===q.right?'Верно.':answers[i]===null?'Ответ не выбран.':'Неверно.'} ${q.explain}`;box.append(feedback)}host.appendChild(box)});const score=document.getElementById('quizScore');if(checked){let correct=questions.filter((q,i)=>answers[i]===q.right).length;score.textContent=`Результат: ${correct} из ${questions.length}. ${correct===questions.length?'Все ответы правильные.':'Посмотрите пояснения к ошибкам и попробуйте ещё раз.'}`;}else{let num=answers.filter(x=>x!==null).length;score.textContent=`Выбрано ответов: ${num} из ${questions.length}.`}}
+document.getElementById('quizCheck').addEventListener('click',()=>{checked=true;renderQuiz()});document.getElementById('quizReset').addEventListener('click',()=>{answers.fill(null);checked=false;renderQuiz()});renderQuiz();
