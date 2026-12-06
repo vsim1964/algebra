@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Урок 34. Умножение разности двух выражений на их сумму</title>
+<link rel="stylesheet" href="../assets/css/algebra_34.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<a href="../index.html">Содержание курса</a>
+<p class="kicker">Алгебра · Глава V · Урок 34</p>
+<h1>Умножение разности двух выражений на их сумму</h1>
+<p class="lead">Как перемножить 49 и 51 без столбика? Оба числа отстоят от 50 на единицу. Поэтому достаточно возвести в квадрат 50 и вычесть 1.</p>
+<p class="formula">(a − b)(a + b) = a² − b²</p>
+<button type="button" data-action="print">Распечатать урок</button>
+</div></header>
+<main class="wrap">
+<nav aria-label="Разделы урока"><a href="#idea">Зачем нужна формула</a><a href="#proof">Вывод</a><a href="#examples">Примеры</a><a href="#labs">Лаборатории</a><a href="#quiz">Самопроверка</a><a href="#summary">Итоги</a></nav>
+<section id="idea"><p class="kicker">01 / Задача</p><h2>Что общего у 49 и 51?</h2>
+<p>Число 49 можно записать как 50 − 1, а 51 как 50 + 1. В обоих множителях повторяются 50 и 1, но знак перед единицей меняется.</p>
+<p class="formula">49 · 51 = (50 − 1)(50 + 1) = 50² − 1² = 2499.</p>
+<p><strong>Разность квадратов</strong> — это разность двух выражений, каждое из которых уже возведено в квадрат. В формуле мы вычитаем b² из a². Это не то же самое, что сначала вычесть b из a, а потом возвести результат в квадрат.</p></section>
+<section id="proof"><p class="kicker">02 / Почему это верно</p><h2>Два произведения взаимно уничтожаются</h2>
+<p>Умножим каждое слагаемое первой скобки на каждое слагаемое второй. Так мы применим распределительное свойство умножения.</p>
+<p class="formula">(a − b)(a + b) = a² + ab − ab − b² = a² − b².</p>
+<p>Смешанные члены, то есть произведения a и b, имеют одинаковую абсолютную величину и противоположные знаки. Их сумма равна нулю. Доказательство работает для любых действительных a и b, в том числе при a &lt; b. Например, (2 − 5)(2 + 5) = −21.</p>
+<h3>Та же идея на рисунке</h3>
+<p>При 0 &lt; b &lt; a вырежем из квадрата со стороной a квадрат со стороной b. Оставшуюся фигуру разделим на прямоугольники a × (a − b) и b × (a − b). Повернём второй и приставим к первому. Площадь не изменится: получится прямоугольник со сторонами a + b и a − b. При b = 0 или a = b одна из частей вырождается; числовое равенство сохраняется.</p>
+<figure><svg viewBox="0 0 620 235" role="img" aria-labelledby="geotitle geodesc"><title id="geotitle">Разность площадей и её перестройка</title><desc id="geodesc">Из квадрата со стороной a удалён верхний правый квадрат b. Из остатка составлен прямоугольник шириной a плюс b и высотой a минус b.</desc>
+<rect x="45" y="28" width="160" height="160" fill="none" stroke="#526682" stroke-width="2"/>
+<rect x="45" y="88" width="160" height="100" fill="#bcd8f6" stroke="#405a79"/>
+<rect x="45" y="28" width="100" height="60" fill="#f6cf86" stroke="#705012"/>
+<rect x="145" y="28" width="60" height="60" fill="none" stroke="#705012" stroke-dasharray="5 4"/>
+<text x="95" y="64" text-anchor="middle">II</text><text x="125" y="147" text-anchor="middle">I</text><text x="175" y="63" text-anchor="middle">b²</text>
+<text x="125" y="216" text-anchor="middle">a</text><text x="248" y="144">→</text>
+<rect x="330" y="88" width="160" height="100" fill="#bcd8f6" stroke="#405a79"/>
+<rect x="490" y="88" width="60" height="100" fill="#f6cf86" stroke="#705012"/>
+<text x="410" y="147" text-anchor="middle">I</text><text x="520" y="147" text-anchor="middle">II</text>
+<text x="440" y="216" text-anchor="middle">a + b</text><text x="557" y="145">a − b</text></svg>
+<figcaption>Часть II повёрнута на 90°. Стороны прямоугольника справа равны a + b и a − b.</figcaption></figure>
+</section>
+<section id="examples"><p class="kicker">03 / Применение</p><h2>Сначала распознайте два выражения</h2>
+<ol><li>Найдите выражение, которое входит в обе скобки с одним и тем же знаком. Запишите его как a.</li><li>Убедитесь, что второе выражение в одной скобке прибавляется, а в другой вычитается. Запишите его как b.</li><li>Возведите в квадрат каждое выражение целиком и запишите a² − b².</li></ol>
+<div class="grid worked">
+<article><h3>Коэффициент тоже возводим в квадрат</h3><p class="formula">(3x − 4)(3x + 4) = (3x)² − 4² = 9x² − 16.</p></article>
+<article><h3>Вместо x может стоять степень</h3><p class="formula">(x² − 3y)(x² + 3y) = (x²)² − (3y)² = x⁴ − 9y².</p></article>
+<article><h3>В дроби возводим в квадрат обе части</h3><p class="formula">(x/2 − 3)(x/2 + 3) = (x/2)² − 3² = x²/4 − 9.</p></article>
+<article><h3>Слагаемые могут стоять в другом порядке</h3><p class="formula">(5 + t)(−t + 5) = (5 + t)(5 − t) = 25 − t².</p></article>
+</div>
+<h3>Когда формулу применять нельзя</h3>
+<p>В (2x + 5)(2x − 4) числа 5 и 4 разные. Поэтому смешанные члены не сокращаются: 4x² − 8x + 10x − 20 = 4x² + 2x − 20. В (a − b)² обе скобки одинаковы, и средний член равен −2ab, а не нулю.</p></section>
+<section id="labs"><p class="kicker">04 / Практика</p><h2>Четыре лаборатории</h2>
+<article class="lab" id="lab-area"><h3>1. Площади в движении</h3><p>Изменяйте a и b. Попробуйте b = 0 и b = a. Что становится с прямоугольником?</p>
+<div class="controls"><label>Сторона a <input id="area-a" type="range" min="1" max="12" value="8"></label><label>Сторона b <input id="area-b" type="range" min="0" max="8" value="3"></label></div>
+<svg id="area-svg" viewBox="0 0 480 198" role="img" aria-label="Квадрат с вырезом и равновеликий прямоугольник"></svg><p id="area-out" class="result" aria-live="polite"></p></article>
+<article class="lab" id="lab-proof"><h3>2. Раскрытие скобок по шагам</h3><p>Выберите целые числа со знаками. Проверьте, что происходит со смешанными членами, когда b отрицательно.</p>
+<div class="controls"><label>a <input id="proof-a" type="range" min="-10" max="10" value="2"></label><label>b <input id="proof-b" type="range" min="-10" max="10" value="5"></label><button id="proof-next" type="button">Следующий шаг</button><button id="proof-reset" type="button">Сначала</button></div>
+<div id="proof-out" class="result" aria-live="polite"></div></article>
+<article class="lab" id="lab-pair"><h3>3. Конструктор двух множителей</h3><p>Подберите вторую скобку к первой. Порядок слагаемых менять можно; выражение под знаком менять нельзя.</p>
+<div class="controls"><label>Первый множитель <select id="pair-a"><option>x − 3</option><option>2x + 4</option><option>5 + t</option></select></label><label>Второй множитель <select id="pair-b"></select></label><button id="pair-check" type="button">Проверить пару</button></div><p id="pair-out" class="result" aria-live="polite"></p></article>
+<article class="lab" id="lab-train"><h3>4. Тренажёр устного счёта</h3><p>Перед вычислением найдите число посередине. У задач со знаком могут получиться отрицательные ответы.</p>
+<p id="train-prompt" class="formula"></p><form id="train-form" class="controls" novalidate><label>Целый ответ <input id="train-answer" type="text" inputmode="text" maxlength="12" autocomplete="off"></label><button type="submit">Проверить</button><button id="train-hint" type="button">Подсказка</button><button id="train-next" type="button">Другая задача</button></form><p id="train-out" class="result" aria-live="polite"></p></article>
+</section>
+<section id="quiz"><p class="kicker">05 / Самопроверка</p><h2>Двенадцать заданий</h2><p>Выберите по одному ответу и нажмите «Проверить ответы». После проверки к каждому заданию откроется объяснение.</p>
+<form id="quiz-form"><div class="grid quiz-grid"><article class="question" data-correct="2"><fieldset><legend>1. Какая пара имеет вид (a − b)(a + b)?</legend><label class="answer"><input type="radio" name="q1" value="0"><span>(x − 3)(x − 3)</span></label><label class="answer"><input type="radio" name="q1" value="1"><span>(x − 3)(x + 4)</span></label><label class="answer"><input type="radio" name="q1" value="2"><span>(x − 3)(x + 3)</span></label><label class="answer"><input type="radio" name="q1" value="3"><span>(2x − 3)(x + 3)</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>В обоих множителях повторяются x и 3; знак перед 3 меняется.</p></details></article>
+<article class="question" data-correct="0"><fieldset><legend>2. Упростите (x + 7)(x − 7).</legend><label class="answer"><input type="radio" name="q2" value="0"><span>x² − 49</span></label><label class="answer"><input type="radio" name="q2" value="1"><span>x² + 49</span></label><label class="answer"><input type="radio" name="q2" value="2"><span>x² − 14x + 49</span></label><label class="answer"><input type="radio" name="q2" value="3"><span>x² − 7</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Квадрат первого выражения равен x², а квадрат второго равен 49.</p></details></article>
+<article class="question" data-correct="3"><fieldset><legend>3. Упростите (3x − 4)(3x + 4).</legend><label class="answer"><input type="radio" name="q3" value="0"><span>3x² − 16</span></label><label class="answer"><input type="radio" name="q3" value="1"><span>9x² − 4</span></label><label class="answer"><input type="radio" name="q3" value="2"><span>9x² + 16</span></label><label class="answer"><input type="radio" name="q3" value="3"><span>9x² − 16</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Возводим в квадрат всё выражение 3x: (3x)² = 9x².</p></details></article>
+<article class="question" data-correct="1"><fieldset><legend>4. Какие члены сокращаются при раскрытии (a − b)(a + b)?</legend><label class="answer"><input type="radio" name="q4" value="0"><span>a² и −b²</span></label><label class="answer"><input type="radio" name="q4" value="1"><span>+ab и −ab</span></label><label class="answer"><input type="radio" name="q4" value="2"><span>a² и +ab</span></label><label class="answer"><input type="radio" name="q4" value="3"><span>−ab и −b²</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Слагаемые +ab и −ab противоположны, поэтому их сумма равна нулю.</p></details></article>
+<article class="question" data-correct="0"><fieldset><legend>5. Вычислите 97 · 103.</legend><label class="answer"><input type="radio" name="q5" value="0"><span>9991</span></label><label class="answer"><input type="radio" name="q5" value="1"><span>10 009</span></label><label class="answer"><input type="radio" name="q5" value="2"><span>9997</span></label><label class="answer"><input type="radio" name="q5" value="3"><span>9703</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Числа на 3 меньше и больше 100: 100² − 3² = 9991.</p></details></article>
+<article class="question" data-correct="2"><fieldset><legend>6. Упростите (x² − 3y)(x² + 3y).</legend><label class="answer"><input type="radio" name="q6" value="0"><span>x² − 9y²</span></label><label class="answer"><input type="radio" name="q6" value="1"><span>x⁴ − 3y²</span></label><label class="answer"><input type="radio" name="q6" value="2"><span>x⁴ − 9y²</span></label><label class="answer"><input type="radio" name="q6" value="3"><span>x⁴ + 9y²</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>(x²)² = x⁴, а (3y)² = 9y².</p></details></article>
+<article class="question" data-correct="1"><fieldset><legend>7. Упростите (x/2 − 3)(x/2 + 3).</legend><label class="answer"><input type="radio" name="q7" value="0"><span>x²/2 − 9</span></label><label class="answer"><input type="radio" name="q7" value="1"><span>x²/4 − 9</span></label><label class="answer"><input type="radio" name="q7" value="2"><span>x²/4 − 3</span></label><label class="answer"><input type="radio" name="q7" value="3"><span>x²/4 + 9</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>При возведении дроби в квадрат возводим в квадрат и числитель, и знаменатель.</p></details></article>
+<article class="question" data-correct="3"><fieldset><legend>8. Чему равно (a − b)(a + b), если a = b?</legend><label class="answer"><input type="radio" name="q8" value="0"><span>a²</span></label><label class="answer"><input type="radio" name="q8" value="1"><span>2a</span></label><label class="answer"><input type="radio" name="q8" value="2"><span>2a²</span></label><label class="answer"><input type="radio" name="q8" value="3"><span>0</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Первый множитель равен нулю. Разность равных квадратов тоже равна нулю.</p></details></article>
+<article class="question" data-correct="2"><fieldset><legend>9. Чему равно (a − b)(a + b), если b = 0?</legend><label class="answer"><input type="radio" name="q9" value="0"><span>0</span></label><label class="answer"><input type="radio" name="q9" value="1"><span>2a</span></label><label class="answer"><input type="radio" name="q9" value="2"><span>a²</span></label><label class="answer"><input type="radio" name="q9" value="3"><span>−a²</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>При b = 0 оба множителя равны a.</p></details></article>
+<article class="question" data-correct="1"><fieldset><legend>10. Упростите (2x + 5)(2x − 4).</legend><label class="answer"><input type="radio" name="q10" value="0"><span>4x² − 20</span></label><label class="answer"><input type="radio" name="q10" value="1"><span>4x² + 2x − 20</span></label><label class="answer"><input type="radio" name="q10" value="2"><span>4x² − 2x − 20</span></label><label class="answer"><input type="radio" name="q10" value="3"><span>4x² + 2x + 20</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>5 и 4 не совпадают, поэтому −8x + 10x = 2x. Формула здесь неприменима.</p></details></article>
+<article class="question" data-correct="0"><fieldset><legend>11. Какое утверждение верно при a = 2, b = 5?</legend><label class="answer"><input type="radio" name="q11" value="0"><span>Произведение равно −21</span></label><label class="answer"><input type="radio" name="q11" value="1"><span>Произведение равно 21</span></label><label class="answer"><input type="radio" name="q11" value="2"><span>Формула не действует</span></label><label class="answer"><input type="radio" name="q11" value="3"><span>Произведение равно 0</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>(2 − 5)(2 + 5) = −3 · 7 = −21, и 2² − 5² = −21.</p></details></article>
+<article class="question" data-correct="3"><fieldset><legend>12. Упростите (5 + t)(5 − t).</legend><label class="answer"><input type="radio" name="q12" value="0"><span>t² − 25</span></label><label class="answer"><input type="radio" name="q12" value="1"><span>25 + t²</span></label><label class="answer"><input type="radio" name="q12" value="2"><span>5 − t²</span></label><label class="answer"><input type="radio" name="q12" value="3"><span>25 − t²</span></label></fieldset><p class="feedback" aria-live="polite"></p><details><summary>Объяснение</summary><p>Общая часть множителей равна 5, а знак перед t меняется. Поэтому первым стоит квадрат 5.</p></details></article></div><div class="controls quiz-actions"><button type="submit">Проверить ответы</button><button type="reset">Начать заново</button><strong id="quiz-score" aria-live="polite"></strong></div></form></section>
+<section id="summary"><p class="kicker">06 / Итоги</p><h2>Квадрат общей части минус квадрат меняющей знак части</h2>
+<p>Формула сокращает раскрытие скобок, когда в них стоят одни и те же выражения, а перед вторым выражением знаки противоположны. В этом уроке мы шли от произведения к разности квадратов. В уроке 35 пойдём обратно: от разности квадратов к множителям.</p>
+<div class="end-links"><a href="algebra_33.html">← Урок 33</a><a href="../index.html">Содержание</a><span>Урок 35 готовится</span></div></section>
+</main><footer class="wrap">Алгебра · Глава V · Урок 34</footer>
+<script src="../assets/js/algebra_34.js"></script><script src="../assets/js/common.js"></script>
+</body></html>
