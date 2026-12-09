@@ -61,7 +61,7 @@ function renderFamily() {
 }
 family.addEventListener("input", renderFamily);
 family.addEventListener("change", renderFamily);
-family.addEventListener("reset", () => queueMicrotask(renderFamily));
+family.addEventListener("reset", () => setTimeout(renderFamily, 0));
 renderFamily();
 const questions = [...check.querySelectorAll(".question")];
 check.addEventListener("submit", (event) => {
